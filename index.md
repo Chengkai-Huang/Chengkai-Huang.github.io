@@ -11,6 +11,8 @@ Hi there! I am a Ph.D. candidate at [Data Dynamics group](http://insdata.org/bet
 - **Recommender Systems:** sequential recommendation, multi-modal recommendation
 
 ## News
+- **[Jul. 2026]** 🎉 One paper about cross-domain recommendation has been accepted to RecSys 2026.
+- **[Jul. 2026]** 🎉 One paper has been accepted to COLM 2026.
 - **[Apr. 2026]** 🎉 Two of our papers on multi-modal reasoning and agentic memory have been accepted to ACL 2026. Congrats to Chuhan and Juexiang!
 - **[Apr. 2026]** 🎉 Three of our papers on latent reasoning for recommendation and retrieval-augmented generation (RAG) have been accepted to SIGIR 2026. Congrats to Tianqi and Xihang!
 - **[Mar. 2026]** 🎉 Our survey on federated large language models has been accepted to PAKDD 2026 [arXiv](https://arxiv.org/pdf/2409.15723).
