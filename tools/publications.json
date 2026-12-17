@@ -1,0 +1,260 @@
+[
+  {
+    "id": "agentic",
+    "venue": "ACM TIST",
+    "year": "Accepted",
+    "area": "Agents",
+    "title": "Towards Agentic Recommender Systems in the Era of Multimodal Large Language Models",
+    "authors": "Chengkai Huang, Junda Wu, Yu Xia, Zixu Yu, Ruhan Wang, Tong Yu, Ruiyi Zhang, Ryan A. Rossi, Branislav Kveton, Dongruo Zhou, Julian McAuley, Lina Yao",
+    "url": "https://arxiv.org/abs/2503.16734",
+    "summary": "What changes when a recommender can ask questions, use tools and plan across multiple interactions?"
+  },
+  {
+    "id": "krel",
+    "venue": "EMNLP Findings",
+    "year": 2026,
+    "area": "Retrieval",
+    "title": "KREL: Automatic Medical Coding via Knowledge-Guided Reasoning over Clinical Evidence with LLMs",
+    "authors": "Xubin Chen, Yipeng Zhou, Wen Sun, Chengkai Huang, Xiaoming Fu, Quan Z. Sheng",
+    "url": "https://aclanthology.org/2026.findings-emnlp.1504/"
+  },
+  {
+    "id": "gcb",
+    "venue": "CIKM",
+    "year": 2026,
+    "area": "Recommendation",
+    "title": "Generative Chain of Behavior for User Trajectory Prediction",
+    "authors": "Chengkai Huang, Xiaodi Chen, Hongtao Huang, Quan Z. Sheng, Lina Yao",
+    "url": "https://doi.org/10.1145/3799682.3839856",
+    "summary": "We represent actions with semantic IDs and generate a sequence of future actions to model how a user’s intent evolves.",
+    "preprint": "https://arxiv.org/abs/2601.18213"
+  },
+  {
+    "id": "short-view",
+    "venue": "CIKM",
+    "year": 2026,
+    "area": "Recommendation",
+    "title": "Closing the Long-Short View Gap in Sequential Recommendation without Cached History",
+    "authors": "Lingfeng Shi, Chengkai Huang†, Lina Yao, James Caverlee",
+    "url": "https://doi.org/10.1145/3799682.3841065"
+  },
+  {
+    "id": "dpgflow",
+    "venue": "RecSys",
+    "year": 2026,
+    "area": "Recommendation",
+    "title": "DPGFlow: Decoupled Preference Guided Flow Matching for Cross Domain Sequential Recommendation",
+    "authors": "Xiaoxin Ye, Chengkai Huang, Hongtao Huang, Shoujin Wang, Lina Yao",
+    "url": "https://doi.org/10.1145/3773078.3831749"
+  },
+  {
+    "id": "fera",
+    "venue": "COLM",
+    "year": 2026,
+    "area": "Learning",
+    "title": "FERA: Uncertainty-Aware Federated Reasoning for Large Language Models",
+    "authors": "Ruhan Wang, Chengkai Huang, Zhiyong Wang, Junda Wu, Rui Wang, Tong Yu, Julian McAuley, Lina Yao, Dongruo Zhou",
+    "url": "https://arxiv.org/abs/2605.10082"
+  },
+  {
+    "id": "flr",
+    "venue": "SIGIR",
+    "year": 2026,
+    "area": "Recommendation",
+    "title": "Factorized Latent Reasoning for LLM-based Recommendation",
+    "authors": "Tianqi Gao*, Chengkai Huang*, Zihan Wang, Cao Liu, Ke Zeng, Lina Yao",
+    "url": "https://doi.org/10.1145/3805712.3809559",
+    "oral": true,
+    "summary": "We separate a user’s preferences into latent factors so a language model can reason about several interests when ranking items."
+  },
+  {
+    "id": "purifying",
+    "venue": "SIGIR",
+    "year": 2026,
+    "area": "Retrieval",
+    "title": "Purifying Multimodal Retrieval: Fragment-Level Evidence Selection for RAG",
+    "authors": "Xihang Wang*, Zihan Wang*, Chengkai Huang†, Cao Liu, Ke Zeng, Quan Z. Sheng, Lina Yao",
+    "url": "https://doi.org/10.1145/3805712.3809692",
+    "oral": true,
+    "summary": "We select the fragments of a retrieved document that help answer a question, reducing the distracting context the model sees.",
+    "preprint": "https://arxiv.org/abs/2604.27600"
+  },
+  {
+    "id": "meg-rag",
+    "venue": "SIGIR",
+    "year": 2026,
+    "area": "Retrieval",
+    "title": "MEG-RAG: Quantifying Multi-modal Evidence Grounding for Evidence Selection in RAG",
+    "authors": "Xihang Wang*, Zihan Wang*, Chengkai Huang†, Quan Z. Sheng, Lina Yao",
+    "url": "https://doi.org/10.1145/3805712.3809947",
+    "code": "https://github.com/XihWang/MEG-RAG",
+    "preprint": "https://arxiv.org/abs/2604.24564"
+  },
+  {
+    "id": "memweaver",
+    "venue": "ACL Findings",
+    "year": 2026,
+    "area": "Agents",
+    "title": "MemWeaver: Weaving Hybrid Memories for Traceable Long-Horizon Agentic Reasoning",
+    "authors": "Juexiang Ye, Xue Li, Yang Xinyu, Chengkai Huang, Lanshun Nie, Lina Yao, Dechen Zhan",
+    "url": "https://aclanthology.org/2026.findings-acl.630/"
+  },
+  {
+    "id": "scenealign",
+    "venue": "ACL",
+    "year": 2026,
+    "area": "Retrieval",
+    "title": "SceneAlign: Aligning Multimodal Reasoning to Scene Graphs in Complex Visual Scenes",
+    "authors": "Chuhan Wang, Xintong Li, Jennifer Yuntong Zhang, Junda Wu, Chengkai Huang, Lina Yao, Julian McAuley, Jingbo Shang",
+    "url": "https://aclanthology.org/2026.acl-long.779/"
+  },
+  {
+    "id": "prunerag",
+    "venue": "WWW",
+    "year": 2026,
+    "area": "Retrieval",
+    "title": "PruneRAG: Confidence-Guided Query Decomposition Trees for Efficient Retrieval-Augmented Generation",
+    "authors": "Shuguang Jiao, Xinyu Xiao, Yunfan Wei, Shuhan Qi, Chengkai Huang†, Quan Z. Sheng, Lina Yao",
+    "url": "https://doi.org/10.1145/3774904.3792103",
+    "oral": true,
+    "code": "https://github.com/Fdioa/PruneRAG",
+    "preprint": "https://arxiv.org/abs/2601.11024"
+  },
+  {
+    "id": "gaussian",
+    "venue": "WWW",
+    "year": 2026,
+    "area": "Recommendation",
+    "title": "Gaussian Mixture Flow Matching with Domain Alignment for Multi-Domain Sequential Recommendation",
+    "authors": "Xiaoxin Ye, Chengkai Huang†, Hongtao Huang, Lina Yao",
+    "url": "https://doi.org/10.1145/3774904.3792279",
+    "oral": true
+  },
+  {
+    "id": "fedllm",
+    "venue": "PAKDD",
+    "year": 2026,
+    "area": "Learning",
+    "title": "Federated Large Language Models: Current Progress and Future Directions",
+    "authors": "Yuhang Yao, Jianyi Zhang, Junda Wu, Chengkai Huang, Yu Xia, Tong Yu, Ruiyi Zhang, Sungchul Kim, Ryan Rossi, Ang Li, Lina Yao, Julian McAuley, Yiran Chen, Carlee Joe-Wong",
+    "url": "https://doi.org/10.1007/978-981-92-1468-6_12",
+    "preprint": "https://arxiv.org/abs/2409.15723"
+  },
+  {
+    "id": "dcrec",
+    "venue": "WSDM",
+    "year": 2026,
+    "area": "Recommendation",
+    "title": "Dual Conditional Diffusion for Sequential Recommendation",
+    "authors": "Hongtao Huang*, Chengkai Huang*, Tong Yu, Xiaojun Chang, Wen Hu, Julian McAuley, Lina Yao",
+    "url": "https://doi.org/10.1145/3773966.3777926",
+    "code": "https://github.com/Chengkai-Huang/DCRec_code",
+    "preprint": "https://arxiv.org/abs/2410.21967"
+  },
+  {
+    "id": "lpdo",
+    "venue": "NeurIPS",
+    "year": 2025,
+    "area": "Recommendation",
+    "title": "Listwise Preference Diffusion Optimization for User Behavior Trajectories Prediction",
+    "authors": "Hongtao Huang*, Chengkai Huang*, Junda Wu, Tong Yu, Julian McAuley, Lina Yao",
+    "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/e9aa0e8679691ba5404c5b0e7caac518-Abstract-Conference.html",
+    "code": "https://github.com/Fr1ck/LPDO",
+    "summary": "We train a diffusion model to compare complete sequences of future actions, preserving preferences that span several steps.",
+    "preprint": "https://arxiv.org/abs/2511.00530"
+  },
+  {
+    "id": "sentiment",
+    "venue": "CIKM",
+    "year": 2025,
+    "area": "Recommendation",
+    "title": "Eliminating Sentiment Bias in Recommender Systems by Counterfactual Inference",
+    "authors": "Le Pan, Yuanjiang Cao, Chengkai Huang, Wenjie Zhang, Lina Yao",
+    "url": "https://doi.org/10.1145/3746252.3760923",
+    "preprint": "https://arxiv.org/abs/2505.03655"
+  },
+  {
+    "id": "tutorial",
+    "venue": "RecSys Tutorial",
+    "year": 2025,
+    "area": "Agents",
+    "title": "A Tutorial on Agentic LLM for Recommender Systems",
+    "authors": "Chengkai Huang, Junda Wu, Tong Yu, Julian McAuley, Lina Yao",
+    "url": "https://doi.org/10.1145/3705328.3748007"
+  },
+  {
+    "id": "ficl",
+    "venue": "ICML",
+    "year": 2025,
+    "area": "Learning",
+    "title": "Federated In-Context Learning: Iterative Refinement for Improved Answer Quality",
+    "authors": "Ruhan Wang*, Zhiyong Wang*, Chengkai Huang*, Rui Wang, Tong Yu, Lina Yao, John C. S. Lui, Dongruo Zhou",
+    "url": "https://proceedings.mlr.press/v267/wang25db.html"
+  },
+  {
+    "id": "adaptive-rag",
+    "venue": "COLING",
+    "year": 2025,
+    "area": "Retrieval",
+    "title": "Embedding-Informed Adaptive Retrieval-Augmented Generation of Large Language Models",
+    "authors": "Chengkai Huang, Yu Xia, Rui Wang, Kaige Xie, Tong Yu, Julian McAuley, Lina Yao",
+    "url": "https://aclanthology.org/2025.coling-main.94/",
+    "preprint": "https://arxiv.org/abs/2404.03514"
+  },
+  {
+    "id": "transfer",
+    "venue": "Neural Networks",
+    "year": 2024,
+    "area": "Learning",
+    "title": "Boosting Fine-tuning via Conditional Online Knowledge Transfer",
+    "authors": "Zhiqiang Liu, Yuhong Li, Chengkai Huang, Kunting Luo, Yanxia Liu",
+    "url": "https://doi.org/10.1016/j.neunet.2023.10.035"
+  },
+  {
+    "id": "dct",
+    "venue": "SIGIR",
+    "year": 2023,
+    "area": "Recommendation",
+    "title": "Dual Contrastive Transformer for Hierarchical Preference Modeling in Sequential Recommendation",
+    "authors": "Chengkai Huang, Shoujin Wang, Xianzhi Wang, Lina Yao",
+    "url": "https://doi.org/10.1145/3539618.3591672",
+    "oral": true
+  },
+  {
+    "id": "excitation",
+    "venue": "WWW",
+    "year": 2023,
+    "area": "Recommendation",
+    "title": "Modeling Temporal Positive and Negative Excitation for Sequential Recommendation",
+    "authors": "Chengkai Huang, Shoujin Wang, Xianzhi Wang, Lina Yao",
+    "url": "https://doi.org/10.1145/3543507.3583463",
+    "oral": true
+  },
+  {
+    "id": "causality",
+    "venue": "CIKM",
+    "year": 2023,
+    "area": "Recommendation",
+    "title": "Contrastive Counterfactual Learning for Causality-aware Interpretable Recommender Systems",
+    "authors": "Guanglin Zhou, Chengkai Huang, Xiaocong Chen, Xiwei Xu, Chen Wang, Liming Zhu, Lina Yao",
+    "url": "https://doi.org/10.1145/3583780.3614823"
+  },
+  {
+    "id": "distillation",
+    "venue": "BMVC",
+    "year": 2021,
+    "area": "Learning",
+    "title": "Semi-Online Knowledge Distillation",
+    "authors": "Zhiqiang Liu, Yanxia Liu, Chengkai Huang",
+    "url": "https://www.bmva-archive.org.uk/bmvc/2021/assets/papers/0382.pdf"
+  },
+  {
+    "id": "hashing",
+    "venue": "IP&M",
+    "year": 2020,
+    "area": "Retrieval",
+    "title": "Explore Instance Similarity: An Instance Correlation Based Hashing Method for Multi-label Cross-model Retrieval",
+    "authors": "Chengkai Huang, Xuan Luo, Jiajia Zhang, Qing Liao, Xuan Wang, Zoe L. Jiang, Shuhan Qi",
+    "url": "https://doi.org/10.1016/j.ipm.2019.102165"
+  }
+]
