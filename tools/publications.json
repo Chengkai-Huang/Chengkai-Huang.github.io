@@ -7,16 +7,17 @@
     "title": "Towards Agentic Recommender Systems in the Era of Multimodal Large Language Models",
     "authors": "Chengkai Huang, Junda Wu, Yu Xia, Zixu Yu, Ruhan Wang, Tong Yu, Ruiyi Zhang, Ryan A. Rossi, Branislav Kveton, Dongruo Zhou, Julian McAuley, Lina Yao",
     "url": "https://arxiv.org/abs/2503.16734",
-    "summary": "What changes when a recommender can ask questions, use tools and plan across multiple interactions?"
+    "selected": 3
   },
   {
     "id": "krel",
-    "venue": "EMNLP Findings",
+    "venue": "Findings of EMNLP",
     "year": 2026,
     "area": "Retrieval",
     "title": "KREL: Automatic Medical Coding via Knowledge-Guided Reasoning over Clinical Evidence with LLMs",
     "authors": "Xubin Chen, Yipeng Zhou, Wen Sun, Chengkai Huang, Xiaoming Fu, Quan Z. Sheng",
-    "url": "https://aclanthology.org/2026.findings-emnlp.1504/"
+    "url": "https://aclanthology.org/2026.findings-emnlp.1504/",
+    "preprint": "https://arxiv.org/abs/2608.20887"
   },
   {
     "id": "gcb",
@@ -26,8 +27,8 @@
     "title": "Generative Chain of Behavior for User Trajectory Prediction",
     "authors": "Chengkai Huang, Xiaodi Chen, Hongtao Huang, Quan Z. Sheng, Lina Yao",
     "url": "https://doi.org/10.1145/3799682.3839856",
-    "summary": "We represent actions with semantic IDs and generate a sequence of future actions to model how a user’s intent evolves.",
-    "preprint": "https://arxiv.org/abs/2601.18213"
+    "preprint": "https://arxiv.org/abs/2601.18213",
+    "selected": 1
   },
   {
     "id": "short-view",
@@ -36,7 +37,8 @@
     "area": "Recommendation",
     "title": "Closing the Long-Short View Gap in Sequential Recommendation without Cached History",
     "authors": "Lingfeng Shi, Chengkai Huang†, Lina Yao, James Caverlee",
-    "url": "https://doi.org/10.1145/3799682.3841065"
+    "url": "https://doi.org/10.1145/3799682.3841065",
+    "preprint": "https://arxiv.org/abs/2609.06219"
   },
   {
     "id": "dpgflow",
@@ -65,7 +67,8 @@
     "authors": "Tianqi Gao*, Chengkai Huang*, Zihan Wang, Cao Liu, Ke Zeng, Lina Yao",
     "url": "https://doi.org/10.1145/3805712.3809559",
     "oral": true,
-    "summary": "We separate a user’s preferences into latent factors so a language model can reason about several interests when ranking items."
+    "preprint": "https://arxiv.org/abs/2604.26760",
+    "selected": 2
   },
   {
     "id": "purifying",
@@ -76,8 +79,8 @@
     "authors": "Xihang Wang*, Zihan Wang*, Chengkai Huang†, Cao Liu, Ke Zeng, Quan Z. Sheng, Lina Yao",
     "url": "https://doi.org/10.1145/3805712.3809692",
     "oral": true,
-    "summary": "We select the fragments of a retrieved document that help answer a question, reducing the distracting context the model sees.",
-    "preprint": "https://arxiv.org/abs/2604.27600"
+    "preprint": "https://arxiv.org/abs/2604.27600",
+    "selected": 4
   },
   {
     "id": "meg-rag",
@@ -92,12 +95,13 @@
   },
   {
     "id": "memweaver",
-    "venue": "ACL Findings",
+    "venue": "Findings of ACL",
     "year": 2026,
     "area": "Agents",
     "title": "MemWeaver: Weaving Hybrid Memories for Traceable Long-Horizon Agentic Reasoning",
     "authors": "Juexiang Ye, Xue Li, Yang Xinyu, Chengkai Huang, Lanshun Nie, Lina Yao, Dechen Zhan",
-    "url": "https://aclanthology.org/2026.findings-acl.630/"
+    "url": "https://aclanthology.org/2026.findings-acl.630/",
+    "preprint": "https://arxiv.org/abs/2601.18204"
   },
   {
     "id": "scenealign",
@@ -106,7 +110,8 @@
     "area": "Retrieval",
     "title": "SceneAlign: Aligning Multimodal Reasoning to Scene Graphs in Complex Visual Scenes",
     "authors": "Chuhan Wang, Xintong Li, Jennifer Yuntong Zhang, Junda Wu, Chengkai Huang, Lina Yao, Julian McAuley, Jingbo Shang",
-    "url": "https://aclanthology.org/2026.acl-long.779/"
+    "url": "https://aclanthology.org/2026.acl-long.779/",
+    "preprint": "https://arxiv.org/abs/2601.05600"
   },
   {
     "id": "prunerag",
@@ -128,7 +133,8 @@
     "title": "Gaussian Mixture Flow Matching with Domain Alignment for Multi-Domain Sequential Recommendation",
     "authors": "Xiaoxin Ye, Chengkai Huang†, Hongtao Huang, Lina Yao",
     "url": "https://doi.org/10.1145/3774904.3792279",
-    "oral": true
+    "oral": true,
+    "preprint": "https://arxiv.org/abs/2510.21021"
   },
   {
     "id": "fedllm",
@@ -160,8 +166,8 @@
     "authors": "Hongtao Huang*, Chengkai Huang*, Junda Wu, Tong Yu, Julian McAuley, Lina Yao",
     "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/e9aa0e8679691ba5404c5b0e7caac518-Abstract-Conference.html",
     "code": "https://github.com/Fr1ck/LPDO",
-    "summary": "We train a diffusion model to compare complete sequences of future actions, preserving preferences that span several steps.",
-    "preprint": "https://arxiv.org/abs/2511.00530"
+    "preprint": "https://arxiv.org/abs/2511.00530",
+    "selected": 5
   },
   {
     "id": "sentiment",
@@ -189,7 +195,9 @@
     "area": "Learning",
     "title": "Federated In-Context Learning: Iterative Refinement for Improved Answer Quality",
     "authors": "Ruhan Wang*, Zhiyong Wang*, Chengkai Huang*, Rui Wang, Tong Yu, Lina Yao, John C. S. Lui, Dongruo Zhou",
-    "url": "https://proceedings.mlr.press/v267/wang25db.html"
+    "url": "https://proceedings.mlr.press/v267/wang25db.html",
+    "preprint": "https://arxiv.org/abs/2506.07440",
+    "selected": 6
   },
   {
     "id": "adaptive-rag",
@@ -199,7 +207,8 @@
     "title": "Embedding-Informed Adaptive Retrieval-Augmented Generation of Large Language Models",
     "authors": "Chengkai Huang, Yu Xia, Rui Wang, Kaige Xie, Tong Yu, Julian McAuley, Lina Yao",
     "url": "https://aclanthology.org/2025.coling-main.94/",
-    "preprint": "https://arxiv.org/abs/2404.03514"
+    "preprint": "https://arxiv.org/abs/2404.03514",
+    "selected": 7
   },
   {
     "id": "transfer",
@@ -218,7 +227,9 @@
     "title": "Dual Contrastive Transformer for Hierarchical Preference Modeling in Sequential Recommendation",
     "authors": "Chengkai Huang, Shoujin Wang, Xianzhi Wang, Lina Yao",
     "url": "https://doi.org/10.1145/3539618.3591672",
-    "oral": true
+    "oral": true,
+    "preprint": "https://arxiv.org/abs/2410.22790",
+    "selected": 8
   },
   {
     "id": "excitation",
@@ -228,7 +239,9 @@
     "title": "Modeling Temporal Positive and Negative Excitation for Sequential Recommendation",
     "authors": "Chengkai Huang, Shoujin Wang, Xianzhi Wang, Lina Yao",
     "url": "https://doi.org/10.1145/3543507.3583463",
-    "oral": true
+    "oral": true,
+    "preprint": "https://arxiv.org/abs/2410.22013",
+    "selected": 9
   },
   {
     "id": "causality",
@@ -246,7 +259,8 @@
     "area": "Learning",
     "title": "Semi-Online Knowledge Distillation",
     "authors": "Zhiqiang Liu, Yanxia Liu, Chengkai Huang",
-    "url": "https://www.bmva-archive.org.uk/bmvc/2021/assets/papers/0382.pdf"
+    "url": "https://www.bmva-archive.org.uk/bmvc/2021/assets/papers/0382.pdf",
+    "preprint": "https://arxiv.org/abs/2111.11747"
   },
   {
     "id": "hashing",

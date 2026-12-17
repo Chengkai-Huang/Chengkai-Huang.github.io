@@ -1,9 +1,8 @@
-"""Optional PDF rebuild. Requires Python 3, reportlab and Inkscape (for the illustration)."""
+"""Optional PDF rebuild. Requires Python 3, reportlab only."""
 from pathlib import Path
-import subprocess
-import tempfile
 import json
 from html import escape
+from build import preprints
 from reportlab.pdfgen.canvas import Canvas
 from reportlab.lib.pagesizes import A4
 from reportlab.lib.colors import HexColor
@@ -26,13 +25,13 @@ pdfmetrics.registerFontFamily('Regular',normal='Regular',bold='Bold',italic='Reg
 W,H=A4
 x=40
 w=W-2*x
-ink='#132F45'
-blue='#11537B'
-muted='#456171'
-accent='#C84826'
-line='#CBDCE2'
-body='#293F50'
-paper='#FCFBF8'
+ink='#161F29'
+blue='#14548A'
+muted='#454E56'
+accent='#822A28'
+line='#D0D5D9'
+body='#20262C'
+paper='#FFFFFF'
 def new(filename,title):
     global c
     c=Canvas(str(dest/filename),pagesize=A4,pageCompression=1)
@@ -64,7 +63,7 @@ def footer(n):
     box(x,H-43,w,.65,line)
     label(name,H-26,size=9,face='Bold',clr=blue,link=url)
     label('Curriculum vitae    /    December 2026',H-26,left=x+100,size=9,clr=muted)
-    label(f'{n}   /   4',H-26,W-x,9,'Bold',blue,True)
+    label(f'{n}   /   5',H-26,W-x,9,'Bold',blue,True)
     c.showPage()
 def head(s):
     label(name,42,size=12,face='Bold',clr=blue,link=url)
@@ -80,17 +79,16 @@ def row(y,lead,text):
     return par(text,y-10,x+122,w-122,10.5,14.4)+17
 def cv():
     new('CV.pdf',name+' | Curriculum vitae')
-    box(x,36,28,2.1,accent)
-    label('CURRICULUM VITAE',40,x+38,9.5,'Bold',blue)
+    label('CURRICULUM VITAE',40,x,9.5,'Bold',blue)
     label('December 2026',40,W-x,9.5,'Regular',muted,True)
     label(name,88,size=35,face='Display',clr=ink)
     label(mail,111,size=10.7,face='Bold',clr=blue,link='mailto:'+mail)
     label('chengkai-huang.github.io',111,W-x,10.7,'Bold',blue,True,url)
-    y=par('I study how recommender systems and AI agents learn from past behavior and adapt to changing goals. My work spans sequential and generative recommendation, agent memory, language model alignment and multimodal retrieval.',131,size=11.2,lead=15.4)
+    y=par('My research focuses on sequential and generative recommendation, particularly the timing of user interactions and the representation of long histories. I also work on memory in language agents and multimodal retrieval.',131,size=11.2,lead=15.4)
     y=title('Academic appointments',y+31)+5
     entry(y,'Incoming Assistant Professor in Artificial Intelligence','Feb 2027',school+' (BNBU), Department of Computer Science, Zhuhai')
     entry(y+41,'Postdoctoral Researcher, UNSW Sydney','Aug 2026 – present','School of Computer Science and Engineering, Data Dynamics Lab, with Prof. Lina Yao')
-    entry(y+82,'Postdoctoral Researcher, Macquarie University','2026','Intelligent Computing Lab, with Prof. Lina Yao and Prof. Quan Z. Sheng')
+    entry(y+82,'Postdoctoral Researcher, Macquarie University','2026','Intelligent Computing Lab, with Prof. Lina Yao and Prof. Michael Sheng')
     y=title('Education',y+141)+5
     entry(y,'PhD in Computer Science and Engineering','2021 – 2026','University of New South Wales, Sydney. Supervised by Prof. Lina Yao.')
     entry(y+41,'MS in Computer Science and Technology','2019 – 2021','Harbin Institute of Technology, Shenzhen')
@@ -104,10 +102,11 @@ def cv():
     print('Page 1 end',y)
     assert y<800
     footer(1)
-    for n,group in enumerate([papers[:13],papers[13:]],2):
-        head('Publications and tutorial')
+    manuscripts=[dict(rec,venue='arXiv',year=rec['arxiv'],url='https://arxiv.org/abs/'+rec['arxiv']) for rec in preprints]
+    for n,group in enumerate([papers[:13],papers[13:],manuscripts],2):
+        head('Selected preprints' if n==4 else 'Publications and tutorial')
         label('* Equal contribution     † Corresponding author',106,size=9.4,clr=muted)
-        label('Online publication list',106,W-x,9.4,'Bold',blue,True,url+'publications.html')
+        label('Online publication list',106,W-x,9.4,'Bold',blue,True,url+'publications.html'+('#preprints' if n==4 else ''))
         def item(p,y,fs,draw):
             titletext=escape(p['title'])
             a=escape(p['authors']).replace(name,'<b>Chengkai Huang</b>')
@@ -118,7 +117,7 @@ def cv():
             pos=par(head,y,x+99,w-99,fs,fs*1.21,'Bold',ink,draw)
             pos=par(a,pos+2,x+99,w-99,fs-.98,fs*1.095,'Regular',muted,draw)
             return max(y+26,pos)
-        fs=10.35
+        fs=10.9 if n==4 else 10.35
         available=661
         while True:
             used=sum(item(p,0,fs,False) for p in group)
@@ -126,7 +125,7 @@ def cv():
             if gap>8:break
             fs-=.1
             if fs<8.9:raise ValueError('Split publications over more pages.')
-        gap=min(gap,19)
+        gap=min(gap,27 if n==4 else 19)
         y=126
         for i,p in enumerate(group):
             if i>0:box(x,y-gap*.5,w,.5,line)
@@ -154,53 +153,40 @@ def cv():
     y=row(y,'Volunteer','Conference host and volunteer, The Web Conference 2025.')
     y=title('Book project',y+22)+4
     y=row(y,'In preparation','Contributing author, <b>Trustworthy Recommender Systems in the Age of Generative AI and Language Agents</b>. Chapter on security and privacy, Now Publishers.')
-    print('Page 4 end',y)
+    print('Page 5 end',y)
     assert y<798
-    footer(4)
+    footer(5)
     c.save()
 
 def flyer():
     new('Research-Opportunities.pdf','Research opportunities at BNBU | Chengkai Huang')
-    box(0,0,W,H,paper)
-    box(x,45,24,2,accent)
-    label('RESEARCH OPPORTUNITIES',49,x+34,10,'Bold',blue)
-    label('BNBU    /    ZHUHAI, CHINA',49,W-x,9.3,'Bold',blue,True)
-    label('Personalized and',106,size=30,face='Display',clr=ink)
-    label('agentic AI',144,size=30,face='Display',clr=ink)
-    with tempfile.TemporaryDirectory() as td:
-        img=Path(td)/'harbor.png'
-        subprocess.run(['inkscape',str(site/'assets/img/zhuhai.svg'),'--export-filename='+str(img),'--export-width=1250','-b',paper,'-y','1'],check=True)
-        c.drawImage(str(img),298,H-234,266,266*465/720,mask='auto')
-    label(name,182,size=14.2,face='Bold',clr=blue,link=url)
-    label('Incoming Assistant Professor',200,size=11,clr=ink)
-    label('Department of Computer Science',215,size=11,clr=ink)
-    par('I’ll join Beijing Normal-Hong Kong Baptist University (BNBU) in February 2027. I’m looking for students interested in how recommender systems and AI agents can adapt to people as their goals change.',240,size=12,lead=17.5)
-    y=title('Questions we could explore',326)+7
-    for i,(heading,detail) in enumerate([
-        ('Long-term recommendation','How can a model distinguish a temporary interest from a lasting change in taste?'),
-        ('Personalized AI agents','When should an agent rely on memory, and when should it ask a follow-up question?'),
-        ('Multimodal retrieval','Which parts of an image or document actually help a model answer a question?')]):
-        label('0'+str(i+1),y,size=11,face='Bold',clr=accent)
-        label(heading,y,x+32,12,'Bold',ink)
-        par(detail,y+4,x+32,w-32,10.8,14.5)
-        y+=46
-    y=title('Who should get in touch?',y+13)+8
-    def col(left,t,s):
-        label(t,y,left,11.7,'Bold',blue)
-        return par(s,y+8,left,(w-26)/2,10.8,15.2)
-    one=col(x,'Prospective PhD students','If you’re interested in a PhD in Computer Science and Technology, send your CV, intended start date and a brief account of a project. What question would you like to tackle next?')
-    two=col(x+(w+26)/2,'Current BNBU students','Undergraduates and master’s students are welcome. Share your programme, year, weekly availability and a topic you’d like to try. A course project is a good starting point.')
-    y=max(one,two)+28
-    box(x,y,w,98,'#E6F1F5',8)
-    label('Contact Chengkai Huang',y+25,x+18,11,'Bold',ink)
-    label(mail,y+49,x+18,15,'Bold',blue,False,'mailto:'+mail)
-    label('Please include your name and research topic in the subject line.',y+74,x+18,10.6,'Regular',body)
-    y+=123
-    label('chengkai-huang.github.io/students.html',y,x,10,'Bold',blue,link=url+'students.html')
-    label('BNBU Graduate School',y,W-x,10,'Bold',blue,True,prospectus)
-    y=par('PhD applicants must apply through BNBU. Please consult the Graduate School for current requirements, deadlines and funding details. An inquiry does not guarantee admission or funding.',y+12,size=9.7,lead=13.2,clr=muted)
-    print('Flyer end',y)
-    assert y<827
+    label('Research opportunities at BNBU',72,size=28,face='Display',clr=ink)
+    label('Chengkai Huang',105,size=14,face='Bold',clr=ink,link=url)
+    label('Incoming Assistant Professor, Department of Computer Science',124,size=11.5)
+    label(school+' (BNBU), Zhuhai, China',141,size=11.5)
+    label(mail,163,size=11.5,face='Bold',clr=blue,link='mailto:'+mail)
+    def paragraph(content,y):
+        return par(content,y,size=11.9,lead=17.4)
+    y=paragraph('I will join BNBU in February 2027. I am looking for Ph.D. students in recommender systems and information retrieval. I also welcome current BNBU undergraduate and master’s students who would like to work with me on a research project.',184)
+    y=title('Research topics',y+39)
+    for topic,desc,pid in [
+        ('Long user histories.','When we compress a year of clicks into a few tokens, which interests disappear? Compare a monthly summary with a record of recent clicks.','chroniclerec'),
+        ('Time in sequential recommendation.','Do gaps between clicks help predict the next item? Compare frequent and occasional users.','chronosid'),
+        ('Memory in language agents.','If a user changes their mind about one thing, can an assistant update that preference without forgetting the others?','wmem')]:
+        rec=next(p for p in preprints if p['id']==pid)
+        label_text={'chroniclerec':'ChronicleRec','chronosid':'ChronoSID','wmem':'WMem'}[pid]
+        ref=f'<link color="{blue}" href="https://arxiv.org/abs/{rec["arxiv"]}">{label_text}</link>'
+        y=paragraph(f'<b>{topic}</b> {desc} See {ref}.',y)+12
+    y=title('Ph.D. applicants',y+20)
+    y=paragraph('Please email me your CV, your intended start date and a short note about a problem you would like to study. If you have a paper or code to share, include a link and tell me which part you worked on.',y)
+    y=paragraph(f'Apply through the <link color="{blue}" href="https://gs.bnbu.edu.cn/">BNBU Graduate School</link>. The <link color="{blue}" href="{prospectus}">2027 research postgraduate prospectus</link> covers admission requirements, application dates and funding arrangements.',y+10)
+    y=title('BNBU undergraduate and master’s students',y+34)
+    y=paragraph('Tell me your programme, year of study and weekly availability. If you are new to research, a short description of a course project is a good introduction. I would be interested to hear what you tried and what you found difficult.',y)
+    print('Recruitment page end',y)
+    assert y<764
+    box(x,777,w,.65,line)
+    label('chengkai-huang.github.io/students.html',798,x,10.7,'Bold',blue,link=url+'students.html')
+    label(mail,798,W-x,10.7,'Regular',blue,True,'mailto:'+mail)
     c.showPage()
     c.save()
 

@@ -1,27 +1,30 @@
-# Chengkai Huang | Academic homepage
+# Chengkai Huang
 
-This is the ready-to-serve English site for [chengkai-huang.github.io](https://chengkai-huang.github.io/). All fonts, graphics, scripts and public PDFs are local. The website works without a build step.
+This directory contains the English homepage for [chengkai-huang.github.io](https://chengkai-huang.github.io/). Open `index.html` directly to preview it. All three pages, both PDFs and the bibliography are ready to publish. No build step or server-side code is required.
 
-## Preview and deployment
+## GitHub Pages
 
-Open `index.html` directly, or run `python3 -m http.server 8000` from this directory and visit <http://localhost:8000/>. Try a paper search and the student contact links.
+Place the contents of this directory in the root of the publishing branch of `Chengkai-Huang/Chengkai-Huang.github.io`. Keep the hidden `.nojekyll` file and the entire `assets` directory. Review the changes in Git before committing. Check for superseded Jekyll files, such as `index.md`, the sample site and any obsolete public CVs in the old checkout. Preserve the Git metadata, custom domain settings and unrelated files.
 
-The files in this directory belong at the root of the publishing branch of `Chengkai-Huang/Chengkai-Huang.github.io`. Keep `index.html`, `.nojekyll` and the entire `assets` directory together. Preserve Git metadata, custom domains and any unrelated repository files. The attached source used a Jekyll theme with a second demo site. This version replaces both with static HTML.
+## Portrait
 
-For a clean migration, review the changes in Git, remove superseded theme files such as `index.md`, the sample site and unused old CVs from the published tree, then commit the new tree. Updating published files leaves Git history intact. The intended GitHub Pages source is the root of the publishing branch.
+The original photograph is in `assets/img/portrait.webp`. The homepage shows a close view using the `.portrait img` style in `assets/css/site.css`. Publishing this directory makes the entire photo accessible.
 
-## Editing
+To replace it, use the same filename or replace it with `portrait.jpg`, `portrait.jpeg` or `portrait.png`. Keep one photo. Run `python3 tools/build.py` after changing its filename or removing the photograph. For an already cropped headshot, replace the `.portrait img` rule with the following.
 
-- **Home and news** live in `index.html`. The homepage introduces three research areas and features papers with a summary.
-- **Recruitment** lives in `students.html`. Its permanent address once deployed is <https://chengkai-huang.github.io/students.html>. Review contact details and update the Graduate School prospectus for each new cycle.
-- **Publication records** live in `tools/publications.json`. Keep years grouped in reverse chronological order. Use a unique lowercase ID, the venue, year, topic, title, author list and URL. The optional keys are `preprint`, `code`, `oral` and `summary`. Adding a summary also selects the paper for the homepage. Keep existing IDs stable so bookmarked links continue to work.
-- **Rebuild the lists** with `python3 tools/build.py`. Only the blocks between the paper markers in `index.html` and `publications.html` are regenerated. Commit both updated HTML files. No Python runs on the live site.
-- **CV and flyer** are the two PDFs in `assets/files/`. They can be replaced directly. To regenerate them from source, use Python 3 with ReportLab and the Inkscape command-line tool, edit `tools/documents.py` and run `python3 tools/documents.py`. The publication pages are sized for the current list. Check page breaks when expanding it.
-- **Appointment** is written in the future tense for February 2027. After the appointment begins, update the title, biography, page descriptions, recruitment page and both PDFs. The displayed role never changes automatically.
-- **Appearance** is in `assets/css/site.css`. Search and menu interactions are in `assets/js/site.js`. The custom shell mark and Zhuhai illustration are in `assets/img/`.
+```css
+.portrait img{display:block;width:100%;height:100%;object-fit:cover;object-position:center}
+```
 
-## Sources and credits
+## Updates
 
-The archive links to official records, publisher DOIs, or public manuscripts. Titles and author lists follow the published records where available. The [BNBU Graduate School](https://gs.bnbu.edu.cn/) provides formal admissions information.
+- Edit the biography, news, teaching and service in `index.html`. Check that news links still point to the right papers when changing the homepage selections.
+- Edit the note for students in `students.html`. Update the [BNBU Graduate School](https://gs.bnbu.edu.cn/) prospectus for each admissions cycle.
+- In February 2027, after the appointment begins, revise the position, biography, page descriptions and recruitment text. Update both PDFs as well. The wording stays as written until you change it.
+- Keep preprint records in `tools/preprints.json`. Give each item a stable lowercase ID, title, author list, area and arXiv number. Use the existing records as examples. The optional integer `selected` determines the order on the homepage.
+- Keep published papers, accepted papers and tutorials in `tools/publications.json`. Group entries by year, most recent first. To move a preprint to the publications list, keep its ID, use the publisher page as `url`, add the venue and year, and change the `arxiv` number into a full arXiv abstract URL under `preprint`. Remove its old preprint record.
+- Run `python3 tools/build.py` with Python 3.9 or newer to regenerate the marked HTML blocks and `assets/files/preprints.bib`. Check for any old links to the paper when unselecting an entry. The script uses the Python standard library.
+- The public CV and recruitment announcement are in `assets/files/`. Either replace the PDFs directly or edit `tools/documents.py` and run `python3 tools/documents.py` with ReportLab installed. The current CV uses fixed page groups. Review the page breaks and paper references after editing.
+- Styles are in `assets/css/site.css`. The optional search and research area filters are in `assets/js/site.js`. Every entry is readable with JavaScript disabled.
 
-The original repository’s CC0 license is retained for the website template. Publications and other linked material remain subject to their respective rights. The bundled DM Sans and Lora fonts include their SIL Open Font License texts in `assets/fonts/`.
+The original CC0 template license is retained. Publications and photographs have their own rights. The PDF fonts DM Sans and Lora include their SIL Open Font License texts in `assets/fonts/`.

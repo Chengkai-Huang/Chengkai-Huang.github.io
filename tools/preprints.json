@@ -1,0 +1,83 @@
+[
+  {
+    "id": "wmem",
+    "arxiv": "2611.41270",
+    "area": "Agents",
+    "title": "WMem: Learning to Remember by Modeling Memory Dynamics with World Models",
+    "authors": "Huizu Lin, Tao Huang, Peixi Wu, Chengkai Huang, Zijie Liu, Xiangyu Yu, Jitong Song, Yansong Peng, Hebei Li, Lina Yao, Xiaoyan Sun",
+    "selected": 3
+  },
+  {
+    "id": "chroniclerec",
+    "arxiv": "2609.12375",
+    "area": "Recommendation",
+    "title": "ChronicleRec: Pre-training Temporally Anchored Tokens for Lifelong User Modeling",
+    "authors": "Chengkai Huang, Yubin Sheng, Liang Guo, Haoxi Liu, Junwei Pan, Shangyu Zhang, Zhixiang Feng, Chao Zhou, Chengguo Yin, Lina Yao, Haijie Gu, Jie Jiang",
+    "selected": 1
+  },
+  {
+    "id": "auso",
+    "arxiv": "2608.21292",
+    "area": "Agents",
+    "title": "AUSO: Action-Level Unified Skill Optimization from Internalization to Utilization",
+    "authors": "Huizu Lin*, Chengkai Huang*, Tianqi Gao, Tao Huang, Daijiao Liu, Tongxin Li, Xiaoyan Sun, Lina Yao",
+    "selected": 4
+  },
+  {
+    "id": "music",
+    "arxiv": "2608.06928",
+    "area": "Recommendation",
+    "title": "From Classification to Recommendation: Empirical Analysis of Audio Embedding Models Application for Content-Based Music Recommendation",
+    "authors": "Qingrui Li, Haowei Lou, Chengkai Huang, Quan Z. Sheng, Lina Yao"
+  },
+  {
+    "id": "autosift",
+    "arxiv": "2607.12706",
+    "area": "Learning",
+    "title": "AutoSIFT: Automatic Style Sifting for Controllable Speech Generation with Arbitrary Style Infilling",
+    "authors": "Haowei Lou, Junda Wu, Chengkai Huang, Tong Yu, Hye-young Paik, Wen Hu, Lina Yao"
+  },
+  {
+    "id": "seeing-and-reflecting",
+    "arxiv": "2607.07108",
+    "area": "Agents",
+    "title": "Seeing and Reflecting: Multimodal Memory-Enhanced Agent Collaboration for Recommendation",
+    "authors": "Hao Cong, Huizu Lin, Zihan Wang, Chengkai Huang†, Quan Z. Sheng, Lina Yao"
+  },
+  {
+    "id": "chronosid",
+    "arxiv": "2607.03918",
+    "area": "Recommendation",
+    "title": "Beyond Item Order: Temporal Gap Tokenization for Generative Recommendation with Semantic IDs",
+    "authors": "Chengkai Huang, Tianqi Gao, Hongtao Huang, Quan Z. Sheng, Lina Yao",
+    "selected": 2
+  },
+  {
+    "id": "doctor-rag",
+    "arxiv": "2604.00865",
+    "area": "Retrieval",
+    "title": "Doctor-RAG: A Failure-Aware Repair Framework for Agentic Retrieval-Augmented Generation",
+    "authors": "Shuguang Jiao, Chengkai Huang†, Shuhan Qi, Xuan Wang, Yifan Li, Quanchi Weng, Lingchuan Liu, Xunliang Cai, Lina Yao"
+  },
+  {
+    "id": "navigation",
+    "arxiv": "2602.15724",
+    "area": "Retrieval",
+    "title": "Learning to Retrieve Navigable Candidates for Efficient Vision-and-Language Navigation",
+    "authors": "Shutian Gu, Chengkai Huang†, Ruoyu Wang, Lina Yao"
+  },
+  {
+    "id": "pope",
+    "arxiv": "2509.19333",
+    "area": "Learning",
+    "title": "Pluralistic Off-policy Evaluation and Alignment",
+    "authors": "Chengkai Huang, Junda Wu, Zhouhang Xie, Yu Xia, Rui Wang, Tong Yu, Subrata Mitra, Julian McAuley, Lina Yao"
+  },
+  {
+    "id": "fm4rec",
+    "arxiv": "2504.16420",
+    "area": "Recommendation",
+    "title": "A Survey of Foundation Model-Powered Recommender Systems: From Feature-Based, Generative to Agentic Paradigms",
+    "authors": "Chengkai Huang, Hongtao Huang, Tong Yu, Kaige Xie, Junda Wu, Shuai Zhang, Julian McAuley, Dietmar Jannach, Lina Yao"
+  }
+]

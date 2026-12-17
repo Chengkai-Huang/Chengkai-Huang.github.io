@@ -4,313 +4,251 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Publications | Chengkai Huang</title>
-  <meta name="description" content="Papers and tutorials by Chengkai Huang on recommendation, personalized agents, retrieval and machine learning. Search by topic, year, author or venue.">
-  <meta name="theme-color" content="#fcfbf8">
-  <link rel="canonical" href="https://chengkai-huang.github.io/publications.html">
-  <link rel="icon" href="assets/img/mark.svg" type="image/svg+xml">
-  <link rel="preload" href="assets/fonts/Lora_400Regular.ttf" as="font" type="font/ttf" crossorigin>
-  <link rel="stylesheet" href="assets/css/site.css">
+  <meta name="description" content="Research papers, a RecSys tutorial and selected arXiv preprints by Chengkai Huang. Papers are listed by year.">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://chengkai-huang.github.io/publications.html">
   <meta property="og:title" content="Publications | Chengkai Huang">
-  <meta property="og:description" content="Papers and tutorials by Chengkai Huang on recommendation, personalized agents, retrieval and machine learning. Search by topic, year, author or venue.">
+  <meta property="og:description" content="Research papers, a RecSys tutorial and selected arXiv preprints by Chengkai Huang. Papers are listed by year.">
+  <meta property="og:url" content="https://chengkai-huang.github.io/publications.html">
+  <link rel="canonical" href="https://chengkai-huang.github.io/publications.html">
+  <link rel="stylesheet" href="assets/css/site.css">
   <script defer src="assets/js/site.js"></script>
 </head>
-<body id="top">
+<body class="publications" id="top">
 <a class="skip" href="#main">Skip to content</a>
-<header class="site-head">
-  <div class="wrap topbar">
-    <a href="index.html" class="brand"><img src="assets/img/mark.svg" width="40" height="38" alt="">Chengkai Huang</a>
-    <button class="menu-toggle" hidden type="button" aria-controls="nav" aria-expanded="false">Menu <svg aria-hidden="true" class="icon menu" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M3 7h18M3 17h18"/></svg></button>
-    <nav id="nav" aria-label="Main">
-      <a href="index.html">Home</a>
-      <a href="index.html#research">Research</a>
-      <a aria-current="page" href="publications.html">Publications</a>
-      <a href="students.html">Students</a>
-      <a class="cv-link" href="assets/files/CV.pdf" aria-label="Curriculum vitae, PDF">CV <svg aria-hidden="true" class="icon out" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
-    </nav>
-  </div>
-</header>
-<main id="main" class="wrap">
+<nav class="smallnav" aria-label="Site"><a href="index.html">Chengkai Huang</a> <a href="students.html">Students</a> <a href="assets/files/CV.pdf">CV</a></nav>
+<main id="main">
 
-<section class="pub-top">
-  <div class="row-heading">
-    <h1>Publications</h1>
-    <div class="actions"><a class="text-link" href="https://scholar.google.com/citations?user=Zol02CsAAAAJ&amp;hl=en">Google Scholar <svg aria-hidden="true" class="icon out" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a class="text-link" href="https://dblp.org/pid/143/1036.html">DBLP <svg aria-hidden="true" class="icon out" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
-  </div>
-  <p class="legend">* Equal contribution &nbsp; · &nbsp; † Corresponding author</p>
-  <form id="filters" role="search" hidden>
-    <label class="search-box"><svg aria-hidden="true" class="icon search" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input type="search" id="q" aria-label="Search titles, authors, venues and years" placeholder="Title, author, venue or year"></label>
-    <select id="topic" aria-label="Research topic">
-      <option value="">All topics</option>
-      <option value="Recommendation">Recommender systems</option>
-      <option value="Agents">AI agents</option>
-      <option value="Retrieval">Retrieval &amp; multimodal AI</option>
-      <option value="Learning">Machine learning</option>
-    </select>
-    <button type="reset" class="text-link">Clear filters</button>
-    <p id="status" role="status" aria-live="polite"></p>
-  </form>
-</section>
-<div id="library">
+<h1>Publications</h1>
+<p class="intro-links"><a href="https://scholar.google.com/citations?hl=en&amp;user=Zol02CsAAAAJ&amp;view_op=list_works&amp;sortby=pubdate">Google Scholar</a> &nbsp;·&nbsp; <a href="https://dblp.org/pid/143/1036.html">DBLP</a> &nbsp;·&nbsp; <a href="#preprints">Preprints</a></p>
+<form id="filters" hidden role="search">
+  <input id="q" type="search" placeholder="Title, author, venue or year" aria-label="Title, author, venue or year">
+  <select id="topic" aria-label="Research area">
+    <option value="">All areas</option>
+    <option value="Recommendation">Recommender systems</option>
+    <option value="Agents">AI agents</option>
+    <option value="Retrieval">Retrieval and multimodal AI</option>
+    <option value="Learning">Machine learning</option>
+  </select>
+  <button type="reset">Reset</button>
+  <span id="status" role="status"></span>
+</form>
+<p class="legend"><sup>*</sup> Equal contribution &nbsp;&nbsp; <sup>†</sup> Corresponding author</p>
+<div id="archive">
   <!-- papers:start -->
-  <section class="year-group"><h2>Accepted</h2>
+  <section id="accepted" class="year-group">
+    <h2>Accepted</h2>
     <article class="paper" id="agentic" data-topic="Agents">
-      <div class="venue">ACM TIST<span class="year">Accepted</span></div>
-      <div class="info">
-        <h3><a href="https://arxiv.org/abs/2503.16734">Towards Agentic Recommender Systems in the Era of Multimodal Large Language Models</a></h3>
-        <p class="authors"><strong>Chengkai Huang</strong>, Junda Wu, Yu Xia, Zixu Yu, Ruhan Wang, Tong Yu, Ruiyi Zhang, Ryan A. Rossi, Branislav Kveton, Dongruo Zhou, Julian McAuley, Lina Yao</p>
-        
-        <div class="resources"><a href="https://arxiv.org/abs/2503.16734" aria-label="arXiv for Towards Agentic Recommender Systems in the Era of Multimodal Large Language Models">arXiv</a></div>
-      </div>
+      <h3><a href="https://arxiv.org/abs/2503.16734">Towards Agentic Recommender Systems in the Era of Multimodal Large Language Models</a></h3>
+      <p class="authors"><strong>Chengkai Huang</strong>, Junda Wu, Yu Xia, Zixu Yu, Ruhan Wang, Tong Yu, Ruiyi Zhang, Ryan A. Rossi, Branislav Kveton, Dongruo Zhou, Julian McAuley, Lina Yao</p>
+      <p class="source"><em>ACM TIST</em> (accepted) &nbsp;<span class="resource">[<a href="https://arxiv.org/abs/2503.16734">arXiv</a>]</span> <span class="resource">[<a href="https://arxiv.org/pdf/2503.16734">PDF</a>]</span></p>
     </article>
   </section>
-  <section class="year-group"><h2>2026</h2>
+  <section id="year-2026" class="year-group">
+    <h2>2026</h2>
     <article class="paper" id="krel" data-topic="Retrieval">
-      <div class="venue">EMNLP Findings<span class="year">2026</span></div>
-      <div class="info">
-        <h3><a href="https://aclanthology.org/2026.findings-emnlp.1504/">KREL: Automatic Medical Coding via Knowledge-Guided Reasoning over Clinical Evidence with LLMs</a></h3>
-        <p class="authors">Xubin Chen, Yipeng Zhou, Wen Sun, <strong>Chengkai Huang</strong>, Xiaoming Fu, Quan Z. Sheng</p>
-        
-        <div class="resources"><a href="https://aclanthology.org/2026.findings-emnlp.1504/" aria-label="Paper for KREL: Automatic Medical Coding via Knowledge-Guided Reasoning over Clinical Evidence with LLMs">Paper</a></div>
-      </div>
+      <h3><a href="https://aclanthology.org/2026.findings-emnlp.1504/">KREL: Automatic Medical Coding via Knowledge-Guided Reasoning over Clinical Evidence with LLMs</a></h3>
+      <p class="authors">Xubin Chen, Yipeng Zhou, Wen Sun, <strong>Chengkai Huang</strong>, Xiaoming Fu, Quan Z. Sheng</p>
+      <p class="source"><em>Findings of EMNLP</em> 2026 &nbsp;<span class="resource">[<a href="https://aclanthology.org/2026.findings-emnlp.1504/">ACL Anthology</a>]</span> <span class="resource">[<a href="https://arxiv.org/abs/2608.20887">arXiv</a>]</span> <span class="resource">[<a href="https://aclanthology.org/2026.findings-emnlp.1504.pdf">PDF</a>]</span></p>
     </article>
     <article class="paper" id="gcb" data-topic="Recommendation">
-      <div class="venue">CIKM<span class="year">2026</span></div>
-      <div class="info">
-        <h3><a href="https://doi.org/10.1145/3799682.3839856">Generative Chain of Behavior for User Trajectory Prediction</a></h3>
-        <p class="authors"><strong>Chengkai Huang</strong>, Xiaodi Chen, Hongtao Huang, Quan Z. Sheng, Lina Yao</p>
-        
-        <div class="resources"><a href="https://doi.org/10.1145/3799682.3839856" aria-label="Paper for Generative Chain of Behavior for User Trajectory Prediction">Paper</a> <a href="https://arxiv.org/abs/2601.18213" aria-label="arXiv for Generative Chain of Behavior for User Trajectory Prediction">arXiv</a></div>
-      </div>
+      <h3><a href="https://doi.org/10.1145/3799682.3839856">Generative Chain of Behavior for User Trajectory Prediction</a></h3>
+      <p class="authors"><strong>Chengkai Huang</strong>, Xiaodi Chen, Hongtao Huang, Quan Z. Sheng, Lina Yao</p>
+      <p class="source"><em>CIKM</em> 2026 &nbsp;<span class="resource">[<a href="https://doi.org/10.1145/3799682.3839856">DOI</a>]</span> <span class="resource">[<a href="https://arxiv.org/abs/2601.18213">arXiv</a>]</span> <span class="resource">[<a href="https://arxiv.org/pdf/2601.18213">PDF</a>]</span></p>
     </article>
     <article class="paper" id="short-view" data-topic="Recommendation">
-      <div class="venue">CIKM<span class="year">2026</span></div>
-      <div class="info">
-        <h3><a href="https://doi.org/10.1145/3799682.3841065">Closing the Long-Short View Gap in Sequential Recommendation without Cached History</a></h3>
-        <p class="authors">Lingfeng Shi, <strong>Chengkai Huang</strong>†, Lina Yao, James Caverlee</p>
-        
-        <div class="resources"><a href="https://doi.org/10.1145/3799682.3841065" aria-label="Paper for Closing the Long-Short View Gap in Sequential Recommendation without Cached History">Paper</a></div>
-      </div>
+      <h3><a href="https://doi.org/10.1145/3799682.3841065">Closing the Long-Short View Gap in Sequential Recommendation without Cached History</a></h3>
+      <p class="authors">Lingfeng Shi, <strong>Chengkai Huang</strong><sup>†</sup>, Lina Yao, James Caverlee</p>
+      <p class="source"><em>CIKM</em> 2026 &nbsp;<span class="resource">[<a href="https://doi.org/10.1145/3799682.3841065">DOI</a>]</span> <span class="resource">[<a href="https://arxiv.org/abs/2609.06219">arXiv</a>]</span> <span class="resource">[<a href="https://arxiv.org/pdf/2609.06219">PDF</a>]</span></p>
     </article>
     <article class="paper" id="dpgflow" data-topic="Recommendation">
-      <div class="venue">RecSys<span class="year">2026</span></div>
-      <div class="info">
-        <h3><a href="https://doi.org/10.1145/3773078.3831749">DPGFlow: Decoupled Preference Guided Flow Matching for Cross Domain Sequential Recommendation</a></h3>
-        <p class="authors">Xiaoxin Ye, <strong>Chengkai Huang</strong>, Hongtao Huang, Shoujin Wang, Lina Yao</p>
-        
-        <div class="resources"><a href="https://doi.org/10.1145/3773078.3831749" aria-label="Paper for DPGFlow: Decoupled Preference Guided Flow Matching for Cross Domain Sequential Recommendation">Paper</a></div>
-      </div>
+      <h3><a href="https://doi.org/10.1145/3773078.3831749">DPGFlow: Decoupled Preference Guided Flow Matching for Cross Domain Sequential Recommendation</a></h3>
+      <p class="authors">Xiaoxin Ye, <strong>Chengkai Huang</strong>, Hongtao Huang, Shoujin Wang, Lina Yao</p>
+      <p class="source"><em>RecSys</em> 2026 &nbsp;<span class="resource">[<a href="https://doi.org/10.1145/3773078.3831749">DOI</a>]</span></p>
     </article>
     <article class="paper" id="fera" data-topic="Learning">
-      <div class="venue">COLM<span class="year">2026</span></div>
-      <div class="info">
-        <h3><a href="https://arxiv.org/abs/2605.10082">FERA: Uncertainty-Aware Federated Reasoning for Large Language Models</a></h3>
-        <p class="authors">Ruhan Wang, <strong>Chengkai Huang</strong>, Zhiyong Wang, Junda Wu, Rui Wang, Tong Yu, Julian McAuley, Lina Yao, Dongruo Zhou</p>
-        
-        <div class="resources"><a href="https://arxiv.org/abs/2605.10082" aria-label="arXiv for FERA: Uncertainty-Aware Federated Reasoning for Large Language Models">arXiv</a></div>
-      </div>
+      <h3><a href="https://arxiv.org/abs/2605.10082">FERA: Uncertainty-Aware Federated Reasoning for Large Language Models</a></h3>
+      <p class="authors">Ruhan Wang, <strong>Chengkai Huang</strong>, Zhiyong Wang, Junda Wu, Rui Wang, Tong Yu, Julian McAuley, Lina Yao, Dongruo Zhou</p>
+      <p class="source"><em>COLM</em> 2026 &nbsp;<span class="resource">[<a href="https://arxiv.org/abs/2605.10082">arXiv</a>]</span> <span class="resource">[<a href="https://arxiv.org/pdf/2605.10082">PDF</a>]</span></p>
     </article>
     <article class="paper" id="flr" data-topic="Recommendation">
-      <div class="venue">SIGIR<span class="year">2026</span><span class="oral">Oral</span></div>
-      <div class="info">
-        <h3><a href="https://doi.org/10.1145/3805712.3809559">Factorized Latent Reasoning for LLM-based Recommendation</a></h3>
-        <p class="authors">Tianqi Gao*, <strong>Chengkai Huang</strong>*, Zihan Wang, Cao Liu, Ke Zeng, Lina Yao</p>
-        
-        <div class="resources"><a href="https://doi.org/10.1145/3805712.3809559" aria-label="Paper for Factorized Latent Reasoning for LLM-based Recommendation">Paper</a></div>
-      </div>
+      <h3><a href="https://doi.org/10.1145/3805712.3809559">Factorized Latent Reasoning for LLM-based Recommendation</a></h3>
+      <p class="authors">Tianqi Gao<sup>*</sup>, <strong>Chengkai Huang</strong><sup>*</sup>, Zihan Wang, Cao Liu, Ke Zeng, Lina Yao</p>
+      <p class="source"><em>SIGIR</em> 2026 <span class="oral">(Oral)</span> &nbsp;<span class="resource">[<a href="https://doi.org/10.1145/3805712.3809559">DOI</a>]</span> <span class="resource">[<a href="https://arxiv.org/abs/2604.26760">arXiv</a>]</span> <span class="resource">[<a href="https://arxiv.org/pdf/2604.26760">PDF</a>]</span></p>
     </article>
     <article class="paper" id="purifying" data-topic="Retrieval">
-      <div class="venue">SIGIR<span class="year">2026</span><span class="oral">Oral</span></div>
-      <div class="info">
-        <h3><a href="https://doi.org/10.1145/3805712.3809692">Purifying Multimodal Retrieval: Fragment-Level Evidence Selection for RAG</a></h3>
-        <p class="authors">Xihang Wang*, Zihan Wang*, <strong>Chengkai Huang</strong>†, Cao Liu, Ke Zeng, Quan Z. Sheng, Lina Yao</p>
-        
-        <div class="resources"><a href="https://doi.org/10.1145/3805712.3809692" aria-label="Paper for Purifying Multimodal Retrieval: Fragment-Level Evidence Selection for RAG">Paper</a> <a href="https://arxiv.org/abs/2604.27600" aria-label="arXiv for Purifying Multimodal Retrieval: Fragment-Level Evidence Selection for RAG">arXiv</a></div>
-      </div>
+      <h3><a href="https://doi.org/10.1145/3805712.3809692">Purifying Multimodal Retrieval: Fragment-Level Evidence Selection for RAG</a></h3>
+      <p class="authors">Xihang Wang<sup>*</sup>, Zihan Wang<sup>*</sup>, <strong>Chengkai Huang</strong><sup>†</sup>, Cao Liu, Ke Zeng, Quan Z. Sheng, Lina Yao</p>
+      <p class="source"><em>SIGIR</em> 2026 <span class="oral">(Oral)</span> &nbsp;<span class="resource">[<a href="https://doi.org/10.1145/3805712.3809692">DOI</a>]</span> <span class="resource">[<a href="https://arxiv.org/abs/2604.27600">arXiv</a>]</span> <span class="resource">[<a href="https://arxiv.org/pdf/2604.27600">PDF</a>]</span></p>
     </article>
     <article class="paper" id="meg-rag" data-topic="Retrieval">
-      <div class="venue">SIGIR<span class="year">2026</span></div>
-      <div class="info">
-        <h3><a href="https://doi.org/10.1145/3805712.3809947">MEG-RAG: Quantifying Multi-modal Evidence Grounding for Evidence Selection in RAG</a></h3>
-        <p class="authors">Xihang Wang*, Zihan Wang*, <strong>Chengkai Huang</strong>†, Quan Z. Sheng, Lina Yao</p>
-        
-        <div class="resources"><a href="https://doi.org/10.1145/3805712.3809947" aria-label="Paper for MEG-RAG: Quantifying Multi-modal Evidence Grounding for Evidence Selection in RAG">Paper</a> <a href="https://arxiv.org/abs/2604.24564" aria-label="arXiv for MEG-RAG: Quantifying Multi-modal Evidence Grounding for Evidence Selection in RAG">arXiv</a> <a href="https://github.com/XihWang/MEG-RAG" aria-label="Code for MEG-RAG: Quantifying Multi-modal Evidence Grounding for Evidence Selection in RAG">Code</a></div>
-      </div>
+      <h3><a href="https://doi.org/10.1145/3805712.3809947">MEG-RAG: Quantifying Multi-modal Evidence Grounding for Evidence Selection in RAG</a></h3>
+      <p class="authors">Xihang Wang<sup>*</sup>, Zihan Wang<sup>*</sup>, <strong>Chengkai Huang</strong><sup>†</sup>, Quan Z. Sheng, Lina Yao</p>
+      <p class="source"><em>SIGIR</em> 2026 &nbsp;<span class="resource">[<a href="https://doi.org/10.1145/3805712.3809947">DOI</a>]</span> <span class="resource">[<a href="https://arxiv.org/abs/2604.24564">arXiv</a>]</span> <span class="resource">[<a href="https://arxiv.org/pdf/2604.24564">PDF</a>]</span> <span class="resource">[<a href="https://github.com/XihWang/MEG-RAG">Code</a>]</span></p>
     </article>
     <article class="paper" id="memweaver" data-topic="Agents">
-      <div class="venue">ACL Findings<span class="year">2026</span></div>
-      <div class="info">
-        <h3><a href="https://aclanthology.org/2026.findings-acl.630/">MemWeaver: Weaving Hybrid Memories for Traceable Long-Horizon Agentic Reasoning</a></h3>
-        <p class="authors">Juexiang Ye, Xue Li, Yang Xinyu, <strong>Chengkai Huang</strong>, Lanshun Nie, Lina Yao, Dechen Zhan</p>
-        
-        <div class="resources"><a href="https://aclanthology.org/2026.findings-acl.630/" aria-label="Paper for MemWeaver: Weaving Hybrid Memories for Traceable Long-Horizon Agentic Reasoning">Paper</a></div>
-      </div>
+      <h3><a href="https://aclanthology.org/2026.findings-acl.630/">MemWeaver: Weaving Hybrid Memories for Traceable Long-Horizon Agentic Reasoning</a></h3>
+      <p class="authors">Juexiang Ye, Xue Li, Yang Xinyu, <strong>Chengkai Huang</strong>, Lanshun Nie, Lina Yao, Dechen Zhan</p>
+      <p class="source"><em>Findings of ACL</em> 2026 &nbsp;<span class="resource">[<a href="https://aclanthology.org/2026.findings-acl.630/">ACL Anthology</a>]</span> <span class="resource">[<a href="https://arxiv.org/abs/2601.18204">arXiv</a>]</span> <span class="resource">[<a href="https://aclanthology.org/2026.findings-acl.630.pdf">PDF</a>]</span></p>
     </article>
     <article class="paper" id="scenealign" data-topic="Retrieval">
-      <div class="venue">ACL<span class="year">2026</span></div>
-      <div class="info">
-        <h3><a href="https://aclanthology.org/2026.acl-long.779/">SceneAlign: Aligning Multimodal Reasoning to Scene Graphs in Complex Visual Scenes</a></h3>
-        <p class="authors">Chuhan Wang, Xintong Li, Jennifer Yuntong Zhang, Junda Wu, <strong>Chengkai Huang</strong>, Lina Yao, Julian McAuley, Jingbo Shang</p>
-        
-        <div class="resources"><a href="https://aclanthology.org/2026.acl-long.779/" aria-label="Paper for SceneAlign: Aligning Multimodal Reasoning to Scene Graphs in Complex Visual Scenes">Paper</a></div>
-      </div>
+      <h3><a href="https://aclanthology.org/2026.acl-long.779/">SceneAlign: Aligning Multimodal Reasoning to Scene Graphs in Complex Visual Scenes</a></h3>
+      <p class="authors">Chuhan Wang, Xintong Li, Jennifer Yuntong Zhang, Junda Wu, <strong>Chengkai Huang</strong>, Lina Yao, Julian McAuley, Jingbo Shang</p>
+      <p class="source"><em>ACL</em> 2026 &nbsp;<span class="resource">[<a href="https://aclanthology.org/2026.acl-long.779/">ACL Anthology</a>]</span> <span class="resource">[<a href="https://arxiv.org/abs/2601.05600">arXiv</a>]</span> <span class="resource">[<a href="https://aclanthology.org/2026.acl-long.779.pdf">PDF</a>]</span></p>
     </article>
     <article class="paper" id="prunerag" data-topic="Retrieval">
-      <div class="venue">WWW<span class="year">2026</span><span class="oral">Oral</span></div>
-      <div class="info">
-        <h3><a href="https://doi.org/10.1145/3774904.3792103">PruneRAG: Confidence-Guided Query Decomposition Trees for Efficient Retrieval-Augmented Generation</a></h3>
-        <p class="authors">Shuguang Jiao, Xinyu Xiao, Yunfan Wei, Shuhan Qi, <strong>Chengkai Huang</strong>†, Quan Z. Sheng, Lina Yao</p>
-        
-        <div class="resources"><a href="https://doi.org/10.1145/3774904.3792103" aria-label="Paper for PruneRAG: Confidence-Guided Query Decomposition Trees for Efficient Retrieval-Augmented Generation">Paper</a> <a href="https://arxiv.org/abs/2601.11024" aria-label="arXiv for PruneRAG: Confidence-Guided Query Decomposition Trees for Efficient Retrieval-Augmented Generation">arXiv</a> <a href="https://github.com/Fdioa/PruneRAG" aria-label="Code for PruneRAG: Confidence-Guided Query Decomposition Trees for Efficient Retrieval-Augmented Generation">Code</a></div>
-      </div>
+      <h3><a href="https://doi.org/10.1145/3774904.3792103">PruneRAG: Confidence-Guided Query Decomposition Trees for Efficient Retrieval-Augmented Generation</a></h3>
+      <p class="authors">Shuguang Jiao, Xinyu Xiao, Yunfan Wei, Shuhan Qi, <strong>Chengkai Huang</strong><sup>†</sup>, Quan Z. Sheng, Lina Yao</p>
+      <p class="source"><em>WWW</em> 2026 <span class="oral">(Oral)</span> &nbsp;<span class="resource">[<a href="https://doi.org/10.1145/3774904.3792103">DOI</a>]</span> <span class="resource">[<a href="https://arxiv.org/abs/2601.11024">arXiv</a>]</span> <span class="resource">[<a href="https://arxiv.org/pdf/2601.11024">PDF</a>]</span> <span class="resource">[<a href="https://github.com/Fdioa/PruneRAG">Code</a>]</span></p>
     </article>
     <article class="paper" id="gaussian" data-topic="Recommendation">
-      <div class="venue">WWW<span class="year">2026</span><span class="oral">Oral</span></div>
-      <div class="info">
-        <h3><a href="https://doi.org/10.1145/3774904.3792279">Gaussian Mixture Flow Matching with Domain Alignment for Multi-Domain Sequential Recommendation</a></h3>
-        <p class="authors">Xiaoxin Ye, <strong>Chengkai Huang</strong>†, Hongtao Huang, Lina Yao</p>
-        
-        <div class="resources"><a href="https://doi.org/10.1145/3774904.3792279" aria-label="Paper for Gaussian Mixture Flow Matching with Domain Alignment for Multi-Domain Sequential Recommendation">Paper</a></div>
-      </div>
+      <h3><a href="https://doi.org/10.1145/3774904.3792279">Gaussian Mixture Flow Matching with Domain Alignment for Multi-Domain Sequential Recommendation</a></h3>
+      <p class="authors">Xiaoxin Ye, <strong>Chengkai Huang</strong><sup>†</sup>, Hongtao Huang, Lina Yao</p>
+      <p class="source"><em>WWW</em> 2026 <span class="oral">(Oral)</span> &nbsp;<span class="resource">[<a href="https://doi.org/10.1145/3774904.3792279">DOI</a>]</span> <span class="resource">[<a href="https://arxiv.org/abs/2510.21021">arXiv</a>]</span> <span class="resource">[<a href="https://arxiv.org/pdf/2510.21021">PDF</a>]</span></p>
     </article>
     <article class="paper" id="fedllm" data-topic="Learning">
-      <div class="venue">PAKDD<span class="year">2026</span></div>
-      <div class="info">
-        <h3><a href="https://doi.org/10.1007/978-981-92-1468-6_12">Federated Large Language Models: Current Progress and Future Directions</a></h3>
-        <p class="authors">Yuhang Yao, Jianyi Zhang, Junda Wu, <strong>Chengkai Huang</strong>, Yu Xia, Tong Yu, Ruiyi Zhang, Sungchul Kim, Ryan Rossi, Ang Li, Lina Yao, Julian McAuley, Yiran Chen, Carlee Joe-Wong</p>
-        
-        <div class="resources"><a href="https://doi.org/10.1007/978-981-92-1468-6_12" aria-label="Paper for Federated Large Language Models: Current Progress and Future Directions">Paper</a> <a href="https://arxiv.org/abs/2409.15723" aria-label="arXiv for Federated Large Language Models: Current Progress and Future Directions">arXiv</a></div>
-      </div>
+      <h3><a href="https://doi.org/10.1007/978-981-92-1468-6_12">Federated Large Language Models: Current Progress and Future Directions</a></h3>
+      <p class="authors">Yuhang Yao, Jianyi Zhang, Junda Wu, <strong>Chengkai Huang</strong>, Yu Xia, Tong Yu, Ruiyi Zhang, Sungchul Kim, Ryan Rossi, Ang Li, Lina Yao, Julian McAuley, Yiran Chen, Carlee Joe-Wong</p>
+      <p class="source"><em>PAKDD</em> 2026 &nbsp;<span class="resource">[<a href="https://doi.org/10.1007/978-981-92-1468-6_12">DOI</a>]</span> <span class="resource">[<a href="https://arxiv.org/abs/2409.15723">arXiv</a>]</span> <span class="resource">[<a href="https://arxiv.org/pdf/2409.15723">PDF</a>]</span></p>
     </article>
     <article class="paper" id="dcrec" data-topic="Recommendation">
-      <div class="venue">WSDM<span class="year">2026</span></div>
-      <div class="info">
-        <h3><a href="https://doi.org/10.1145/3773966.3777926">Dual Conditional Diffusion for Sequential Recommendation</a></h3>
-        <p class="authors">Hongtao Huang*, <strong>Chengkai Huang</strong>*, Tong Yu, Xiaojun Chang, Wen Hu, Julian McAuley, Lina Yao</p>
-        
-        <div class="resources"><a href="https://doi.org/10.1145/3773966.3777926" aria-label="Paper for Dual Conditional Diffusion for Sequential Recommendation">Paper</a> <a href="https://arxiv.org/abs/2410.21967" aria-label="arXiv for Dual Conditional Diffusion for Sequential Recommendation">arXiv</a> <a href="https://github.com/Chengkai-Huang/DCRec_code" aria-label="Code for Dual Conditional Diffusion for Sequential Recommendation">Code</a></div>
-      </div>
+      <h3><a href="https://doi.org/10.1145/3773966.3777926">Dual Conditional Diffusion for Sequential Recommendation</a></h3>
+      <p class="authors">Hongtao Huang<sup>*</sup>, <strong>Chengkai Huang</strong><sup>*</sup>, Tong Yu, Xiaojun Chang, Wen Hu, Julian McAuley, Lina Yao</p>
+      <p class="source"><em>WSDM</em> 2026 &nbsp;<span class="resource">[<a href="https://doi.org/10.1145/3773966.3777926">DOI</a>]</span> <span class="resource">[<a href="https://arxiv.org/abs/2410.21967">arXiv</a>]</span> <span class="resource">[<a href="https://arxiv.org/pdf/2410.21967">PDF</a>]</span> <span class="resource">[<a href="https://github.com/Chengkai-Huang/DCRec_code">Code</a>]</span></p>
     </article>
   </section>
-  <section class="year-group"><h2>2025</h2>
+  <section id="year-2025" class="year-group">
+    <h2>2025</h2>
     <article class="paper" id="lpdo" data-topic="Recommendation">
-      <div class="venue">NeurIPS<span class="year">2025</span></div>
-      <div class="info">
-        <h3><a href="https://proceedings.neurips.cc/paper_files/paper/2025/hash/e9aa0e8679691ba5404c5b0e7caac518-Abstract-Conference.html">Listwise Preference Diffusion Optimization for User Behavior Trajectories Prediction</a></h3>
-        <p class="authors">Hongtao Huang*, <strong>Chengkai Huang</strong>*, Junda Wu, Tong Yu, Julian McAuley, Lina Yao</p>
-        
-        <div class="resources"><a href="https://proceedings.neurips.cc/paper_files/paper/2025/hash/e9aa0e8679691ba5404c5b0e7caac518-Abstract-Conference.html" aria-label="Paper for Listwise Preference Diffusion Optimization for User Behavior Trajectories Prediction">Paper</a> <a href="https://arxiv.org/abs/2511.00530" aria-label="arXiv for Listwise Preference Diffusion Optimization for User Behavior Trajectories Prediction">arXiv</a> <a href="https://github.com/Fr1ck/LPDO" aria-label="Code for Listwise Preference Diffusion Optimization for User Behavior Trajectories Prediction">Code</a></div>
-      </div>
+      <h3><a href="https://proceedings.neurips.cc/paper_files/paper/2025/hash/e9aa0e8679691ba5404c5b0e7caac518-Abstract-Conference.html">Listwise Preference Diffusion Optimization for User Behavior Trajectories Prediction</a></h3>
+      <p class="authors">Hongtao Huang<sup>*</sup>, <strong>Chengkai Huang</strong><sup>*</sup>, Junda Wu, Tong Yu, Julian McAuley, Lina Yao</p>
+      <p class="source"><em>NeurIPS</em> 2025 &nbsp;<span class="resource">[<a href="https://proceedings.neurips.cc/paper_files/paper/2025/hash/e9aa0e8679691ba5404c5b0e7caac518-Abstract-Conference.html">Proceedings</a>]</span> <span class="resource">[<a href="https://arxiv.org/abs/2511.00530">arXiv</a>]</span> <span class="resource">[<a href="https://arxiv.org/pdf/2511.00530">PDF</a>]</span> <span class="resource">[<a href="https://github.com/Fr1ck/LPDO">Code</a>]</span></p>
     </article>
     <article class="paper" id="sentiment" data-topic="Recommendation">
-      <div class="venue">CIKM<span class="year">2025</span></div>
-      <div class="info">
-        <h3><a href="https://doi.org/10.1145/3746252.3760923">Eliminating Sentiment Bias in Recommender Systems by Counterfactual Inference</a></h3>
-        <p class="authors">Le Pan, Yuanjiang Cao, <strong>Chengkai Huang</strong>, Wenjie Zhang, Lina Yao</p>
-        
-        <div class="resources"><a href="https://doi.org/10.1145/3746252.3760923" aria-label="Paper for Eliminating Sentiment Bias in Recommender Systems by Counterfactual Inference">Paper</a> <a href="https://arxiv.org/abs/2505.03655" aria-label="arXiv for Eliminating Sentiment Bias in Recommender Systems by Counterfactual Inference">arXiv</a></div>
-      </div>
+      <h3><a href="https://doi.org/10.1145/3746252.3760923">Eliminating Sentiment Bias in Recommender Systems by Counterfactual Inference</a></h3>
+      <p class="authors">Le Pan, Yuanjiang Cao, <strong>Chengkai Huang</strong>, Wenjie Zhang, Lina Yao</p>
+      <p class="source"><em>CIKM</em> 2025 &nbsp;<span class="resource">[<a href="https://doi.org/10.1145/3746252.3760923">DOI</a>]</span> <span class="resource">[<a href="https://arxiv.org/abs/2505.03655">arXiv</a>]</span> <span class="resource">[<a href="https://arxiv.org/pdf/2505.03655">PDF</a>]</span></p>
     </article>
     <article class="paper" id="tutorial" data-topic="Agents">
-      <div class="venue">RecSys Tutorial<span class="year">2025</span></div>
-      <div class="info">
-        <h3><a href="https://doi.org/10.1145/3705328.3748007">A Tutorial on Agentic LLM for Recommender Systems</a></h3>
-        <p class="authors"><strong>Chengkai Huang</strong>, Junda Wu, Tong Yu, Julian McAuley, Lina Yao</p>
-        
-        <div class="resources"><a href="https://doi.org/10.1145/3705328.3748007" aria-label="Paper for A Tutorial on Agentic LLM for Recommender Systems">Paper</a></div>
-      </div>
+      <h3><a href="https://doi.org/10.1145/3705328.3748007">A Tutorial on Agentic LLM for Recommender Systems</a></h3>
+      <p class="authors"><strong>Chengkai Huang</strong>, Junda Wu, Tong Yu, Julian McAuley, Lina Yao</p>
+      <p class="source"><em>RecSys Tutorial</em> 2025 &nbsp;<span class="resource">[<a href="https://doi.org/10.1145/3705328.3748007">DOI</a>]</span></p>
     </article>
     <article class="paper" id="ficl" data-topic="Learning">
-      <div class="venue">ICML<span class="year">2025</span></div>
-      <div class="info">
-        <h3><a href="https://proceedings.mlr.press/v267/wang25db.html">Federated In-Context Learning: Iterative Refinement for Improved Answer Quality</a></h3>
-        <p class="authors">Ruhan Wang*, Zhiyong Wang*, <strong>Chengkai Huang</strong>*, Rui Wang, Tong Yu, Lina Yao, John C. S. Lui, Dongruo Zhou</p>
-        
-        <div class="resources"><a href="https://proceedings.mlr.press/v267/wang25db.html" aria-label="Paper for Federated In-Context Learning: Iterative Refinement for Improved Answer Quality">Paper</a></div>
-      </div>
+      <h3><a href="https://proceedings.mlr.press/v267/wang25db.html">Federated In-Context Learning: Iterative Refinement for Improved Answer Quality</a></h3>
+      <p class="authors">Ruhan Wang<sup>*</sup>, Zhiyong Wang<sup>*</sup>, <strong>Chengkai Huang</strong><sup>*</sup>, Rui Wang, Tong Yu, Lina Yao, John C. S. Lui, Dongruo Zhou</p>
+      <p class="source"><em>ICML</em> 2025 &nbsp;<span class="resource">[<a href="https://proceedings.mlr.press/v267/wang25db.html">Proceedings</a>]</span> <span class="resource">[<a href="https://arxiv.org/abs/2506.07440">arXiv</a>]</span> <span class="resource">[<a href="https://arxiv.org/pdf/2506.07440">PDF</a>]</span></p>
     </article>
     <article class="paper" id="adaptive-rag" data-topic="Retrieval">
-      <div class="venue">COLING<span class="year">2025</span></div>
-      <div class="info">
-        <h3><a href="https://aclanthology.org/2025.coling-main.94/">Embedding-Informed Adaptive Retrieval-Augmented Generation of Large Language Models</a></h3>
-        <p class="authors"><strong>Chengkai Huang</strong>, Yu Xia, Rui Wang, Kaige Xie, Tong Yu, Julian McAuley, Lina Yao</p>
-        
-        <div class="resources"><a href="https://aclanthology.org/2025.coling-main.94/" aria-label="Paper for Embedding-Informed Adaptive Retrieval-Augmented Generation of Large Language Models">Paper</a> <a href="https://arxiv.org/abs/2404.03514" aria-label="arXiv for Embedding-Informed Adaptive Retrieval-Augmented Generation of Large Language Models">arXiv</a></div>
-      </div>
+      <h3><a href="https://aclanthology.org/2025.coling-main.94/">Embedding-Informed Adaptive Retrieval-Augmented Generation of Large Language Models</a></h3>
+      <p class="authors"><strong>Chengkai Huang</strong>, Yu Xia, Rui Wang, Kaige Xie, Tong Yu, Julian McAuley, Lina Yao</p>
+      <p class="source"><em>COLING</em> 2025 &nbsp;<span class="resource">[<a href="https://aclanthology.org/2025.coling-main.94/">ACL Anthology</a>]</span> <span class="resource">[<a href="https://arxiv.org/abs/2404.03514">arXiv</a>]</span> <span class="resource">[<a href="https://aclanthology.org/2025.coling-main.94.pdf">PDF</a>]</span></p>
     </article>
   </section>
-  <section class="year-group"><h2>2024</h2>
+  <section id="year-2024" class="year-group">
+    <h2>2024</h2>
     <article class="paper" id="transfer" data-topic="Learning">
-      <div class="venue">Neural Networks<span class="year">2024</span></div>
-      <div class="info">
-        <h3><a href="https://doi.org/10.1016/j.neunet.2023.10.035">Boosting Fine-tuning via Conditional Online Knowledge Transfer</a></h3>
-        <p class="authors">Zhiqiang Liu, Yuhong Li, <strong>Chengkai Huang</strong>, Kunting Luo, Yanxia Liu</p>
-        
-        <div class="resources"><a href="https://doi.org/10.1016/j.neunet.2023.10.035" aria-label="Paper for Boosting Fine-tuning via Conditional Online Knowledge Transfer">Paper</a></div>
-      </div>
+      <h3><a href="https://doi.org/10.1016/j.neunet.2023.10.035">Boosting Fine-tuning via Conditional Online Knowledge Transfer</a></h3>
+      <p class="authors">Zhiqiang Liu, Yuhong Li, <strong>Chengkai Huang</strong>, Kunting Luo, Yanxia Liu</p>
+      <p class="source"><em>Neural Networks</em> 2024 &nbsp;<span class="resource">[<a href="https://doi.org/10.1016/j.neunet.2023.10.035">DOI</a>]</span></p>
     </article>
   </section>
-  <section class="year-group"><h2>2023</h2>
+  <section id="year-2023" class="year-group">
+    <h2>2023</h2>
     <article class="paper" id="dct" data-topic="Recommendation">
-      <div class="venue">SIGIR<span class="year">2023</span><span class="oral">Oral</span></div>
-      <div class="info">
-        <h3><a href="https://doi.org/10.1145/3539618.3591672">Dual Contrastive Transformer for Hierarchical Preference Modeling in Sequential Recommendation</a></h3>
-        <p class="authors"><strong>Chengkai Huang</strong>, Shoujin Wang, Xianzhi Wang, Lina Yao</p>
-        
-        <div class="resources"><a href="https://doi.org/10.1145/3539618.3591672" aria-label="Paper for Dual Contrastive Transformer for Hierarchical Preference Modeling in Sequential Recommendation">Paper</a></div>
-      </div>
+      <h3><a href="https://doi.org/10.1145/3539618.3591672">Dual Contrastive Transformer for Hierarchical Preference Modeling in Sequential Recommendation</a></h3>
+      <p class="authors"><strong>Chengkai Huang</strong>, Shoujin Wang, Xianzhi Wang, Lina Yao</p>
+      <p class="source"><em>SIGIR</em> 2023 <span class="oral">(Oral)</span> &nbsp;<span class="resource">[<a href="https://doi.org/10.1145/3539618.3591672">DOI</a>]</span> <span class="resource">[<a href="https://arxiv.org/abs/2410.22790">arXiv</a>]</span> <span class="resource">[<a href="https://arxiv.org/pdf/2410.22790">PDF</a>]</span></p>
     </article>
     <article class="paper" id="excitation" data-topic="Recommendation">
-      <div class="venue">WWW<span class="year">2023</span><span class="oral">Oral</span></div>
-      <div class="info">
-        <h3><a href="https://doi.org/10.1145/3543507.3583463">Modeling Temporal Positive and Negative Excitation for Sequential Recommendation</a></h3>
-        <p class="authors"><strong>Chengkai Huang</strong>, Shoujin Wang, Xianzhi Wang, Lina Yao</p>
-        
-        <div class="resources"><a href="https://doi.org/10.1145/3543507.3583463" aria-label="Paper for Modeling Temporal Positive and Negative Excitation for Sequential Recommendation">Paper</a></div>
-      </div>
+      <h3><a href="https://doi.org/10.1145/3543507.3583463">Modeling Temporal Positive and Negative Excitation for Sequential Recommendation</a></h3>
+      <p class="authors"><strong>Chengkai Huang</strong>, Shoujin Wang, Xianzhi Wang, Lina Yao</p>
+      <p class="source"><em>WWW</em> 2023 <span class="oral">(Oral)</span> &nbsp;<span class="resource">[<a href="https://doi.org/10.1145/3543507.3583463">DOI</a>]</span> <span class="resource">[<a href="https://arxiv.org/abs/2410.22013">arXiv</a>]</span> <span class="resource">[<a href="https://arxiv.org/pdf/2410.22013">PDF</a>]</span></p>
     </article>
     <article class="paper" id="causality" data-topic="Recommendation">
-      <div class="venue">CIKM<span class="year">2023</span></div>
-      <div class="info">
-        <h3><a href="https://doi.org/10.1145/3583780.3614823">Contrastive Counterfactual Learning for Causality-aware Interpretable Recommender Systems</a></h3>
-        <p class="authors">Guanglin Zhou, <strong>Chengkai Huang</strong>, Xiaocong Chen, Xiwei Xu, Chen Wang, Liming Zhu, Lina Yao</p>
-        
-        <div class="resources"><a href="https://doi.org/10.1145/3583780.3614823" aria-label="Paper for Contrastive Counterfactual Learning for Causality-aware Interpretable Recommender Systems">Paper</a></div>
-      </div>
+      <h3><a href="https://doi.org/10.1145/3583780.3614823">Contrastive Counterfactual Learning for Causality-aware Interpretable Recommender Systems</a></h3>
+      <p class="authors">Guanglin Zhou, <strong>Chengkai Huang</strong>, Xiaocong Chen, Xiwei Xu, Chen Wang, Liming Zhu, Lina Yao</p>
+      <p class="source"><em>CIKM</em> 2023 &nbsp;<span class="resource">[<a href="https://doi.org/10.1145/3583780.3614823">DOI</a>]</span></p>
     </article>
   </section>
-  <section class="year-group"><h2>2021</h2>
+  <section id="year-2021" class="year-group">
+    <h2>2021</h2>
     <article class="paper" id="distillation" data-topic="Learning">
-      <div class="venue">BMVC<span class="year">2021</span></div>
-      <div class="info">
-        <h3><a href="https://www.bmva-archive.org.uk/bmvc/2021/assets/papers/0382.pdf">Semi-Online Knowledge Distillation</a></h3>
-        <p class="authors">Zhiqiang Liu, Yanxia Liu, <strong>Chengkai Huang</strong></p>
-        
-        <div class="resources"><a href="https://www.bmva-archive.org.uk/bmvc/2021/assets/papers/0382.pdf" aria-label="Paper for Semi-Online Knowledge Distillation">Paper</a></div>
-      </div>
+      <h3><a href="https://www.bmva-archive.org.uk/bmvc/2021/assets/papers/0382.pdf">Semi-Online Knowledge Distillation</a></h3>
+      <p class="authors">Zhiqiang Liu, Yanxia Liu, <strong>Chengkai Huang</strong></p>
+      <p class="source"><em>BMVC</em> 2021 &nbsp;<span class="resource">[<a href="https://arxiv.org/abs/2111.11747">arXiv</a>]</span> <span class="resource">[<a href="https://arxiv.org/pdf/2111.11747">PDF</a>]</span></p>
     </article>
   </section>
-  <section class="year-group"><h2>2020</h2>
+  <section id="year-2020" class="year-group">
+    <h2>2020</h2>
     <article class="paper" id="hashing" data-topic="Retrieval">
-      <div class="venue">IP&amp;M<span class="year">2020</span></div>
-      <div class="info">
-        <h3><a href="https://doi.org/10.1016/j.ipm.2019.102165">Explore Instance Similarity: An Instance Correlation Based Hashing Method for Multi-label Cross-model Retrieval</a></h3>
-        <p class="authors"><strong>Chengkai Huang</strong>, Xuan Luo, Jiajia Zhang, Qing Liao, Xuan Wang, Zoe L. Jiang, Shuhan Qi</p>
-        
-        <div class="resources"><a href="https://doi.org/10.1016/j.ipm.2019.102165" aria-label="Paper for Explore Instance Similarity: An Instance Correlation Based Hashing Method for Multi-label Cross-model Retrieval">Paper</a></div>
-      </div>
+      <h3><a href="https://doi.org/10.1016/j.ipm.2019.102165">Explore Instance Similarity: An Instance Correlation Based Hashing Method for Multi-label Cross-model Retrieval</a></h3>
+      <p class="authors"><strong>Chengkai Huang</strong>, Xuan Luo, Jiajia Zhang, Qing Liao, Xuan Wang, Zoe L. Jiang, Shuhan Qi</p>
+      <p class="source"><em>IP&amp;M</em> 2020 &nbsp;<span class="resource">[<a href="https://doi.org/10.1016/j.ipm.2019.102165">DOI</a>]</span></p>
     </article>
   </section>
   <!-- papers:end -->
 </div>
+<section id="preprints" class="year-group">
+  <div class="heading"><h2>Preprints</h2><a href="assets/files/preprints.bib" download>Download BibTeX</a></div>
+  <!-- preprints:start -->
+    <article class="paper" id="wmem" data-topic="Agents" data-kind="Preprint">
+      <h3><a href="https://arxiv.org/abs/2611.41270">WMem: Learning to Remember by Modeling Memory Dynamics with World Models</a></h3>
+      <p class="authors">Huizu Lin, Tao Huang, Peixi Wu, <strong>Chengkai Huang</strong>, Zijie Liu, Xiangyu Yu, Jitong Song, Yansong Peng, Hebei Li, Lina Yao, Xiaoyan Sun</p>
+      <p class="source"><a href="https://arxiv.org/abs/2611.41270">arXiv:2611.41270</a>, 2026 &nbsp;<span class="resource">[<a href="https://arxiv.org/pdf/2611.41270">PDF</a>]</span></p>
+    </article>
+    <article class="paper" id="chroniclerec" data-topic="Recommendation" data-kind="Preprint">
+      <h3><a href="https://arxiv.org/abs/2609.12375">ChronicleRec: Pre-training Temporally Anchored Tokens for Lifelong User Modeling</a></h3>
+      <p class="authors"><strong>Chengkai Huang</strong>, Yubin Sheng, Liang Guo, Haoxi Liu, Junwei Pan, Shangyu Zhang, Zhixiang Feng, Chao Zhou, Chengguo Yin, Lina Yao, Haijie Gu, Jie Jiang</p>
+      <p class="source"><a href="https://arxiv.org/abs/2609.12375">arXiv:2609.12375</a>, 2026 &nbsp;<span class="resource">[<a href="https://arxiv.org/pdf/2609.12375">PDF</a>]</span></p>
+    </article>
+    <article class="paper" id="auso" data-topic="Agents" data-kind="Preprint">
+      <h3><a href="https://arxiv.org/abs/2608.21292">AUSO: Action-Level Unified Skill Optimization from Internalization to Utilization</a></h3>
+      <p class="authors">Huizu Lin<sup>*</sup>, <strong>Chengkai Huang</strong><sup>*</sup>, Tianqi Gao, Tao Huang, Daijiao Liu, Tongxin Li, Xiaoyan Sun, Lina Yao</p>
+      <p class="source"><a href="https://arxiv.org/abs/2608.21292">arXiv:2608.21292</a>, 2026 &nbsp;<span class="resource">[<a href="https://arxiv.org/pdf/2608.21292">PDF</a>]</span></p>
+    </article>
+    <article class="paper" id="music" data-topic="Recommendation" data-kind="Preprint">
+      <h3><a href="https://arxiv.org/abs/2608.06928">From Classification to Recommendation: Empirical Analysis of Audio Embedding Models Application for Content-Based Music Recommendation</a></h3>
+      <p class="authors">Qingrui Li, Haowei Lou, <strong>Chengkai Huang</strong>, Quan Z. Sheng, Lina Yao</p>
+      <p class="source"><a href="https://arxiv.org/abs/2608.06928">arXiv:2608.06928</a>, 2026 &nbsp;<span class="resource">[<a href="https://arxiv.org/pdf/2608.06928">PDF</a>]</span></p>
+    </article>
+    <article class="paper" id="autosift" data-topic="Learning" data-kind="Preprint">
+      <h3><a href="https://arxiv.org/abs/2607.12706">AutoSIFT: Automatic Style Sifting for Controllable Speech Generation with Arbitrary Style Infilling</a></h3>
+      <p class="authors">Haowei Lou, Junda Wu, <strong>Chengkai Huang</strong>, Tong Yu, Hye-young Paik, Wen Hu, Lina Yao</p>
+      <p class="source"><a href="https://arxiv.org/abs/2607.12706">arXiv:2607.12706</a>, 2026 &nbsp;<span class="resource">[<a href="https://arxiv.org/pdf/2607.12706">PDF</a>]</span></p>
+    </article>
+    <article class="paper" id="seeing-and-reflecting" data-topic="Agents" data-kind="Preprint">
+      <h3><a href="https://arxiv.org/abs/2607.07108">Seeing and Reflecting: Multimodal Memory-Enhanced Agent Collaboration for Recommendation</a></h3>
+      <p class="authors">Hao Cong, Huizu Lin, Zihan Wang, <strong>Chengkai Huang</strong><sup>†</sup>, Quan Z. Sheng, Lina Yao</p>
+      <p class="source"><a href="https://arxiv.org/abs/2607.07108">arXiv:2607.07108</a>, 2026 &nbsp;<span class="resource">[<a href="https://arxiv.org/pdf/2607.07108">PDF</a>]</span></p>
+    </article>
+    <article class="paper" id="chronosid" data-topic="Recommendation" data-kind="Preprint">
+      <h3><a href="https://arxiv.org/abs/2607.03918">Beyond Item Order: Temporal Gap Tokenization for Generative Recommendation with Semantic IDs</a></h3>
+      <p class="authors"><strong>Chengkai Huang</strong>, Tianqi Gao, Hongtao Huang, Quan Z. Sheng, Lina Yao</p>
+      <p class="source"><a href="https://arxiv.org/abs/2607.03918">arXiv:2607.03918</a>, 2026 &nbsp;<span class="resource">[<a href="https://arxiv.org/pdf/2607.03918">PDF</a>]</span></p>
+    </article>
+    <article class="paper" id="doctor-rag" data-topic="Retrieval" data-kind="Preprint">
+      <h3><a href="https://arxiv.org/abs/2604.00865">Doctor-RAG: A Failure-Aware Repair Framework for Agentic Retrieval-Augmented Generation</a></h3>
+      <p class="authors">Shuguang Jiao, <strong>Chengkai Huang</strong><sup>†</sup>, Shuhan Qi, Xuan Wang, Yifan Li, Quanchi Weng, Lingchuan Liu, Xunliang Cai, Lina Yao</p>
+      <p class="source"><a href="https://arxiv.org/abs/2604.00865">arXiv:2604.00865</a>, 2026 &nbsp;<span class="resource">[<a href="https://arxiv.org/pdf/2604.00865">PDF</a>]</span></p>
+    </article>
+    <article class="paper" id="navigation" data-topic="Retrieval" data-kind="Preprint">
+      <h3><a href="https://arxiv.org/abs/2602.15724">Learning to Retrieve Navigable Candidates for Efficient Vision-and-Language Navigation</a></h3>
+      <p class="authors">Shutian Gu, <strong>Chengkai Huang</strong><sup>†</sup>, Ruoyu Wang, Lina Yao</p>
+      <p class="source"><a href="https://arxiv.org/abs/2602.15724">arXiv:2602.15724</a>, 2026 &nbsp;<span class="resource">[<a href="https://arxiv.org/pdf/2602.15724">PDF</a>]</span></p>
+    </article>
+    <article class="paper" id="pope" data-topic="Learning" data-kind="Preprint">
+      <h3><a href="https://arxiv.org/abs/2509.19333">Pluralistic Off-policy Evaluation and Alignment</a></h3>
+      <p class="authors"><strong>Chengkai Huang</strong>, Junda Wu, Zhouhang Xie, Yu Xia, Rui Wang, Tong Yu, Subrata Mitra, Julian McAuley, Lina Yao</p>
+      <p class="source"><a href="https://arxiv.org/abs/2509.19333">arXiv:2509.19333</a>, 2025 &nbsp;<span class="resource">[<a href="https://arxiv.org/pdf/2509.19333">PDF</a>]</span></p>
+    </article>
+    <article class="paper" id="fm4rec" data-topic="Recommendation" data-kind="Preprint">
+      <h3><a href="https://arxiv.org/abs/2504.16420">A Survey of Foundation Model-Powered Recommender Systems: From Feature-Based, Generative to Agentic Paradigms</a></h3>
+      <p class="authors"><strong>Chengkai Huang</strong>, Hongtao Huang, Tong Yu, Kaige Xie, Junda Wu, Shuai Zhang, Julian McAuley, Dietmar Jannach, Lina Yao</p>
+      <p class="source"><a href="https://arxiv.org/abs/2504.16420">arXiv:2504.16420</a>, 2025 &nbsp;<span class="resource">[<a href="https://arxiv.org/pdf/2504.16420">PDF</a>]</span></p>
+    </article>
+  <!-- preprints:end -->
+</section>
 </main>
-<footer>
-  <div class="wrap foot">
-    <span>© Chengkai Huang</span>
-    <a href="mailto:chengkay.huang@gmail.com">chengkay.huang@gmail.com</a>
-    <a class="back" href="#top">Back to top <svg aria-hidden="true" class="icon up" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M12 20V4m-7 7 7-7 7 7"/></svg></a>
-  </div>
-</footer>
+<footer><span>Chengkai Huang &nbsp; · &nbsp; December 2026</span><a href="#top">Back to top</a></footer>
 </body>
 </html>

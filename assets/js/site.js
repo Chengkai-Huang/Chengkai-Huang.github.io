@@ -1,24 +1,5 @@
 // All content and navigation remain available without JavaScript.
 (() => {
-  const toggle = document.querySelector('.menu-toggle');
-  const nav = document.querySelector('#nav');
-  function setMenu(open) {
-    toggle.setAttribute('aria-expanded', String(open));
-    nav.classList.toggle('is-open', open);
-  }
-  toggle.hidden = false;
-  toggle.addEventListener('click', () => setMenu(!nav.classList.contains('is-open')));
-  nav.addEventListener('click', event => {
-    if (event.target.closest('a')) setMenu(false);
-  });
-  document.addEventListener('keydown', event => {
-    if (event.key === 'Escape' && nav.classList.contains('is-open')) {
-      setMenu(false);
-      toggle.focus();
-    }
-  });
-  document.documentElement.classList.add('enhanced');
-
   const form = document.querySelector('#filters');
   if (!form) return;
   const query = document.querySelector('#q');
@@ -27,7 +8,7 @@
   const sections = [...document.querySelectorAll('.year-group')];
   const status = document.querySelector('#status');
   const normalize = str => str.toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
-  const index = papers.map(p => normalize(p.textContent + ' ' + p.dataset.topic + ' ' + p.id));
+  const index = papers.map(p => normalize(p.textContent + ' ' + p.dataset.topic + ' ' + p.id + ' ' + (p.dataset.kind || '')));
   function update(writeUrl = false) {
     const terms = normalize(query.value).split(/\s+/);
     let count = 0;
@@ -62,6 +43,11 @@
       update();
     }
   }
+  const jump = document.querySelector('a[href="#preprints"]');
+  jump.addEventListener('click', () => {
+    query.value = topic.value = '';
+    update(true);
+  });
   form.hidden = false;
   form.addEventListener('submit', e => {e.preventDefault(); update(true);});
   form.addEventListener('reset', e => {
